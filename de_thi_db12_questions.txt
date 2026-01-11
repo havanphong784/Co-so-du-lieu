@@ -1,0 +1,286 @@
+Phần câu hỏi:
+Câu 1:
+A. relationship
+B. database
+C. instance
+D. table
+
+Câu 2:
+A. Commonly
+B. Always
+C. Seldom
+D. Never
+
+Câu 3:
+A. Combines the output from multiple queries and does not include the same number of columns.
+B. Combines the output from no more than two queries and does not include the same number of columns.
+C. Combines the output from multiple queries and must include the same number of columns.
+D. Combines the output from no more than two queries and must include the same number of columns.
+
+Câu 4:
+A. Indivisible
+B. Different
+C. Divisible
+D. Constant
+
+Câu 5:
+A. SUM, AVG, MIN, MAX, SUB
+B. SUM, AVG, MIN, MAX, NAME
+C. COUNT, SUM, AVG, MAX, MIN
+D. SUM, AVG, SUB, DIV, MIN
+
+Câu 6:
+A. CHANGE INDEX ID
+B. CREATE INDEX ID
+C. ADD INDEX ID
+D. REMOVE INDEX ID
+
+Câu 7:
+A. form
+B. file
+C. report
+D. table
+
+Câu 8:
+A. You do not create them with SQL.
+B. They are the same thing as a function.
+C. They include procedural and SQL statements.
+D. They do not need to have a unique name.
+
+Câu 9:
+A. DDL
+B. DML
+C. HTML
+D. XML
+
+Câu 10:
+A. NEW TABLE
+B. CREATE TABLE
+C. INSERT TABLE
+D. MAKE TABLE
+
+Câu 11:
+A. Entities
+B. Primary keys
+C. Relationships
+D. Attributes
+
+Câu 12:
+A. Cannot have its results sorted using ORDER BY.
+B. Can always be duplicated by a join.
+C. Can only be used with two tables.
+D. Has a distinct form that cannot be duplicated by a join.
+
+Câu 13:
+A. IN and NOT IN
+B. NOT IN
+C. LIKE
+D. IN
+
+Câu 14:
+A. Enterprise
+B. Personal
+C. Workgroup
+D. Department
+
+Câu 15:
+A. Candidate key
+B. Sub key
+C. Super key
+D. Foreign key
+
+Câu 16:
+A. Relational algebra
+B. Query language
+C. Domain relational calculus
+D. Tuple relational calculus
+
+Câu 17:
+A. Composite keys
+B. Determinants
+C. Candidate keys
+D. Foreign keys
+
+Câu 18:
+A. Attribute
+B. Identifier
+C. Relationship
+D. Entity
+
+Câu 19:
+A. DROP TABLE CUSTOMER;
+B. REMOVE TABLE CUSTOMER;
+C. DELETE TABLE CUSTOMER;
+D. UPDATE TABLE CUSTOMER;
+
+Câu 20:
+A. NEW
+B. CREATE
+C. MAKE
+D. INSERT
+
+Câu 21:
+A. Attributes
+B. Tables
+C. Rows
+D. Relations
+
+Câu 22:
+A. Fields
+B. Records
+C. Tables
+D. Keys
+
+Câu 23:
+A. Sun ACCESS
+B. JSP/SQL
+C. JDBC/SQL
+D. MySQL
+
+Câu 24:
+A. Identifies a row.
+B. Must always be composed of two or more columns.
+C. Identifies a column
+D. Can only be one column.
+
+Câu 25:
+A. Key
+B. Tuple
+C. Determinant
+D. Relation
+
+Câu 26:
+A. DISTINCT
+B. UNIQUE
+C. SINGLE
+D. ONLY
+
+Câu 27:
+A. (A,B) is a composite determinant.
+B. C is a determinant.
+C. A → C.
+D. B → C.
+
+Câu 28:
+A. Acts like a WHERE clause but is used for rows rather than columns.
+B. Acts like a WHERE clause but is used for columns rather than groups.
+C. Acts like a WHERE clause but is used for groups rather than rows.
+D. Acts EXACTLY like a WHERE clause.
+
+Câu 29:
+A. SQL can be optimized
+B. Greater security
+C. Increased network traffic
+D. Code sharing
+
+Câu 30:
+A. A way to establish an IF-THEN-ELSE in SQL.
+B. A way to establish a loop in SQL.
+C. A way to establish a data definition in SQL.
+D. A way to establish an assignment in SQL.
+
+Câu 31:
+A. Column of a table.
+B. Two dimensional table
+C. Row of a table
+D. Column of a table
+
+Câu 32:
+A. Tuple
+B. Column
+C. Key
+D. Record
+
+Câu 33:
+A. question mark (?); asterisk (*)
+B. asterisk (*); percent sign (%)
+C. underscore(_); question mark (?)
+D. percent sign (%); underscore (_)
+
+Câu 34:
+A. Field
+B. Attribute
+C. Instance
+D. Tuple
+
+Câu 35:
+A. A data sublanguage
+B. A DBMS
+C. A programming language
+D. An operating system
+
+Câu 36:
+A. You do not create them with SQL.
+B. They have an event, condition, and action.
+C. They execute against only some applications that access a database.
+D. They cannot cascade.
+
+Câu 37:
+A. Query results
+B. Another table
+C. A view
+D. A relation
+
+Câu 38:
+A. ORDER BY
+B. ALIGN BY
+C. GROUP BY
+D. SORT BY
+
+Câu 39:
+A. To limit the column displayed
+B. Sort the results
+C. For ranges
+D. As a wildcard
+
+Câu 40:
+A. Field
+B. Column
+C. Record
+D. Relation
+Phần đáp án:
+1 B
+2 C
+3 C
+4 A
+5 C
+6 B
+7 D
+8 C
+9 A
+10 B
+11 B
+12 A
+13 C
+14 A
+15 C
+16 A
+17 C
+18 B
+19 A
+20 D
+21 A
+22 C
+23 D
+24 A
+25 A
+26 A
+27 A
+28 C
+29 C
+30 A
+31 A
+32 B
+33 A
+34 D
+35 A
+36
+B
+37
+C
+38
+A
+39
+C
+40
+C

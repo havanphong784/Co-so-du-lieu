@@ -1,4 +1,3 @@
-// Multiple Choice Questions Data
 const mcqData = [
     {
         id: 171,
@@ -6,8 +5,8 @@ const mcqData = [
         question: "How many JDBC driver types does Sun define?",
         options: {
             A: "Four",
-            C: "Two",
             B: "Three",
+            C: "Two",
             D: "One"
         },
         answer: "A",
@@ -19,8 +18,8 @@ const mcqData = [
         question: "What SQL structure is used to limit column values of a table?",
         options: {
             A: "The LIMIT constraint",
-            C: "The VALUE constaint",
-            B: "The COUNT constaint",
+            B: "The COUNT constraint",
+            C: "The VALUE constraint",
             D: "The CHECK constraint"
         },
         answer: "D",
@@ -32,8 +31,8 @@ const mcqData = [
         question: "Which of the following statements is true concerning routines and triggers?",
         options: {
             A: "Both have to be called to operate.",
-            C: "Both consist of procedural code.",
             B: "Both are stored in the database.",
+            C: "Both consist of procedural code.",
             D: "Both run automatically."
         },
         answer: "B",
@@ -45,8 +44,8 @@ const mcqData = [
         question: "Data administrators are responsible for:",
         options: {
             A: "Writing application programs.",
-            C: "Overall management of data resources in an organization.",
             B: "Managing technical issues in the database environment.",
+            C: "Overall management of data resources in an organization.",
             D: "Physical database design."
         },
         answer: "C",
@@ -58,8 +57,8 @@ const mcqData = [
         question: "When assessing the table structure of an acquired set of tables with data, determining foreign keys is (part of) the:",
         options: {
             A: "Fourth step",
-            C: "Third step",
             B: "Second step",
+            C: "Third step",
             D: "First step"
         },
         answer: "C",
@@ -71,7 +70,9 @@ const mcqData = [
         question: "An attribute that names or identifies entity instances is a(n):",
         options: {
             A: "Identifier",
-            C: "Attribute"
+            B: "Entity",
+            C: "Attribute",
+            D: "Relationship"
         },
         answer: "A",
         source: "De thi DB01 Cau 6"
@@ -82,8 +83,8 @@ const mcqData = [
         question: "SQL stands for ________ .",
         options: {
             A: "Structured Query Language",
-            C: "Structured Question Language",
             B: "Sequential Question Language",
+            C: "Structured Question Language",
             D: "Sequential Query Language"
         },
         answer: "A",
@@ -95,7 +96,9 @@ const mcqData = [
         question: "SQL data definition commands make up a(n) ________ .",
         options: {
             A: "HTML",
-            C: "DDL"
+            B: "XML",
+            C: "DDL",
+            D: "DML"
         },
         answer: "C",
         source: "De thi DB01 Cau 8"
@@ -106,8 +109,8 @@ const mcqData = [
         question: "A relational database consists of a collection of",
         options: {
             A: "Fields",
-            C: "Tables",
             B: "Keys",
+            C: "Tables",
             D: "Records"
         },
         answer: "C",
@@ -119,8 +122,8 @@ const mcqData = [
         question: "________ was adopted as a national standard by ANSI in 1992.",
         options: {
             A: "Microsoft Access",
-            C: "DBase",
             B: "SQL",
+            C: "DBase",
             D: "Oracle"
         },
         answer: "B",
@@ -132,7 +135,9 @@ const mcqData = [
         question: "One solution to the multivalued dependency constraint problem is to:",
         options: {
             A: "Split the relation into two relations, each with a single theme.",
-            C: "Change the theme."
+            B: "Create a new theme.",
+            C: "Change the theme.",
+            D: "Add a composite key."
         },
         answer: "A",
         source: "De thi DB01 Cau 11"
@@ -143,8 +148,8 @@ const mcqData = [
         question: "The DROP TABLE statement:",
         options: {
             A: "Deletes the table structure along with the table data.",
-            C: "Is not an SQL statement.",
             B: "Deletes the table structure only.",
+            C: "Is not an SQL statement.",
             D: "Works whether or not referential integrity constraints would be violated."
         },
         answer: "A",
@@ -156,8 +161,8 @@ const mcqData = [
         question: "Properties that describe the characteristics of entities are called:",
         options: {
             A: "Entities",
+            B: "Identifiers",
             C: "Attributes",
-            B: "Identifers",
             D: "Relationships"
         },
         answer: "C",
@@ -169,8 +174,8 @@ const mcqData = [
         question: "Views constructed from SQL SELECT statements that conform to the SQL-92 standard may not contain:",
         options: {
             A: "ORDER BY",
-            C: "GROUP BY",
             B: "WHERE",
+            C: "GROUP BY",
             D: "FROM"
         },
         answer: "A",
@@ -182,8 +187,8 @@ const mcqData = [
         question: "Metadata enables database designers and users to do all of the following except:",
         options: {
             A: "What the data mean",
-            C: "What the fine distinctions are between similar data items.",
             B: "Understand what data exist",
+            C: "What the fine distinctions are between similar data items",
             D: "Sample data"
         },
         answer: "D",
@@ -195,7 +200,9 @@ const mcqData = [
         question: "Entities can be associated with one another in which of the following?",
         options: {
             A: "Relationships",
-            C: "Entities"
+            B: "Identifiers",
+            C: "Entities",
+            D: "Attributes"
         },
         answer: "A",
         source: "De thi DB01 Cau 16"
@@ -206,8 +213,8 @@ const mcqData = [
         question: "The SQL statement to create a view is:",
         options: {
             A: "CREATE VIEW",
-            C: "MAKE VIEW",
             B: "NEW VIEW",
+            C: "MAKE VIEW",
             D: "INSERT VIEW"
         },
         answer: "A",
@@ -219,7 +226,9 @@ const mcqData = [
         question: "Which of the following is a group of one or more attributes that uniquely identifies a row?",
         options: {
             A: "Tuple",
-            C: "Relation"
+            B: "Key",
+            C: "Relation",
+            D: "Determinant"
         },
         answer: "B",
         source: "De thi DB01 Cau 18"
@@ -230,7 +239,9 @@ const mcqData = [
         question: "Embedded SQL is which of the following?",
         options: {
             A: "Hard-coded SQL statements in a procedure.",
-            C: "Hard-coded SQL statements in a trigger."
+            B: "Hard-coded SQL statements in a program language such as Java.",
+            C: "Hard-coded SQL statements in a trigger.",
+            D: "The process of making an application capable of generating specific SQL code on the fly."
         },
         answer: "B",
         source: "De thi DB01 Cau 19"
@@ -240,8 +251,10 @@ const mcqData = [
         category: "Exam DB01",
         question: "A view is which of the following?",
         options: {
-            A: "A virtual table that can be accessed via SQL commands",
-            C: "A virtual table that cannot be accessed via SQL commands"
+            A: "A virtual table that can be accessed via SQL commands.",
+            B: "A base table that can be accessed via SQL commands.",
+            C: "A virtual table that cannot be accessed via SQL commands.",
+            D: "A base table that cannot be accessed via SQL commands."
         },
         answer: "A",
         source: "De thi DB01 Cau 20"
@@ -252,8 +265,8 @@ const mcqData = [
         question: "Which one of the following sorts rows in SQL?",
         options: {
             A: "ALIGN BY",
-            C: "SORT BY",
             B: "ORDER BY",
+            C: "SORT BY",
             D: "GROUP BY"
         },
         answer: "B",
@@ -278,8 +291,8 @@ const mcqData = [
         question: "What is an SQL virtual table that is constructed from other tables?",
         options: {
             A: "Another table",
-            C: "A relation",
             B: "Query results",
+            C: "A relation",
             D: "A view"
         },
         answer: "D",
@@ -291,7 +304,9 @@ const mcqData = [
         question: "Which one of the following is a procedural language?",
         options: {
             A: "Tuple relational calculus",
-            C: "Domain relational calculus"
+            B: "Relational algebra",
+            C: "Domain relational calculus",
+            D: "Query language"
         },
         answer: "B",
         source: "De thi DB01 Cau 24"
@@ -302,8 +317,8 @@ const mcqData = [
         question: "A subquery in an SQL SELECT statement:",
         options: {
             A: "Cannot have its results sorted using ORDER BY.",
-            C: "Can only be used with two tables.",
             B: "Has a distinct form that cannot be duplicated by a join.",
+            C: "Can only be used with two tables.",
             D: "Can always be duplicated by a join."
         },
         answer: "A",
@@ -314,10 +329,10 @@ const mcqData = [
         category: "Exam DB01",
         question: "The result of a SQL SELECT statement is a(n) ________ .",
         options: {
-            A: "table",
-            B: "file",
-            C: "report",
-            D: "form"
+            A: "Table",
+            B: "File",
+            C: "Report",
+            D: "Form"
         },
         answer: "A",
         source: "De thi DB01 Cau 26"
@@ -341,8 +356,8 @@ const mcqData = [
         question: "When three or more AND and OR conditions are combined, it is easier to use the SQL keyword(s):",
         options: {
             A: "IN",
-            C: "NOT IN",
             B: "LIKE",
+            C: "NOT IN",
             D: "IN and NOT IN"
         },
         answer: "D",
@@ -354,8 +369,8 @@ const mcqData = [
         question: "Using the SQL GROUP BY phrase with a SELECT statement can help detect which of the following problems?",
         options: {
             A: "The general-purpose remarks column problem",
-            C: "The inconsistent values problem",
             B: "The missing values problem",
+            C: "The inconsistent values problem",
             D: "The multivalue, multicolumn problem"
         },
         answer: "D",
@@ -367,8 +382,8 @@ const mcqData = [
         question: "The command to eliminate a table from a database is:",
         options: {
             A: "REMOVE TABLE CUSTOMER;",
-            C: "DELETE TABLE CUSTOMER;",
             B: "DROP TABLE CUSTOMER;",
+            C: "DELETE TABLE CUSTOMER;",
             D: "UPDATE TABLE CUSTOMER;"
         },
         answer: "B",
@@ -380,7 +395,9 @@ const mcqData = [
         question: "Using which language can a user request information from a database?",
         options: {
             A: "Query",
-            C: "Relational"
+            B: "Structural",
+            C: "Relational",
+            D: "Compiler"
         },
         answer: "A",
         source: "De thi DB01 Cau 31"
@@ -391,8 +408,8 @@ const mcqData = [
         question: "Table is synonymous with the term:",
         options: {
             A: "Record",
-            C: "Relation",
             B: "Column",
+            C: "Relation",
             D: "Field"
         },
         answer: "C",
@@ -404,8 +421,8 @@ const mcqData = [
         question: "The Microsoft Access wildcards are ____ and ____ .",
         options: {
             A: "question mark (?); asterisk (*)",
-            C: "percent sign (%); underscore (_)",
             B: "underscore(_); question mark (?)",
+            C: "percent sign (%); underscore (_)",
             D: "asterisk (*); percent sign (%)"
         },
         answer: "A",
@@ -417,8 +434,8 @@ const mcqData = [
         question: "Which of the following is not a restriction for a table to be a relation?",
         options: {
             A: "The columns must be ordered.",
-            C: "The cells of the table must contain a single value.",
             B: "No two rows in a table may be identical.",
+            C: "The cells of the table must contain a single value.",
             D: "All of the entries in any column must be of the same kind."
         },
         answer: "A",
@@ -430,6 +447,7 @@ const mcqData = [
         question: "Which one of the following is a set of one or more attributes taken collectively to uniquely identify a record?",
         options: {
             A: "Candidate key",
+            B: "Foreign key",
             C: "Sub key",
             D: "Super key"
         },
@@ -442,6 +460,7 @@ const mcqData = [
         question: "What is not an advantage of stored procedures?",
         options: {
             A: "Code sharing",
+            B: "Greater security",
             C: "SQL can be optimized",
             D: "Increased network traffic"
         },
@@ -454,8 +473,8 @@ const mcqData = [
         question: "SQL is:",
         options: {
             A: "A DBMS",
-            C: "A data sublanguage",
             B: "An operating system",
+            C: "A data sublanguage",
             D: "A programming language"
         },
         answer: "C",
@@ -467,8 +486,8 @@ const mcqData = [
         question: "A relation is considered a:",
         options: {
             A: "Column",
-            C: "Two dimensional table",
             B: "Three dimensional table",
+            C: "Two dimensional table",
             D: "One dimensional table"
         },
         answer: "C",
@@ -480,8 +499,8 @@ const mcqData = [
         question: "Which of the following types of databases are the most common?",
         options: {
             A: "Department",
-            C: "Personal",
             B: "Workgroup",
+            C: "Personal",
             D: "Enterprise"
         },
         answer: "D",
@@ -499,16 +518,15 @@ const mcqData = [
         },
         answer: "D",
         source: "De thi DB01 Cau 40"
-    }
-,
+    },
     {
         id: 211,
         category: "Exam DB12",
         question: "Helping people keep track of things is the purpose of a(n) ________ .",
         options: {
             A: "relationship",
-            C: "instance",
             B: "database",
+            C: "instance",
             D: "table"
         },
         answer: "B",
@@ -520,7 +538,9 @@ const mcqData = [
         question: "Creating a read-only database is a task that is ________ assigned to beginning database professionals.",
         options: {
             A: "Commonly",
-            C: "Seldom"
+            B: "Always",
+            C: "Seldom",
+            D: "Never"
         },
         answer: "C",
         source: "Exam DB12 Cau 2"
@@ -531,8 +551,8 @@ const mcqData = [
         question: "A UNION query is which of the following?",
         options: {
             A: "Combines the output from multiple queries and does not include the same number of columns.",
-            C: "Combines the output from multiple queries and must include the same number of columns.",
             B: "Combines the output from no more than two queries and does not include the same number of columns.",
+            C: "Combines the output from multiple queries and must include the same number of columns.",
             D: "Combines the output from no more than two queries and must include the same number of columns."
         },
         answer: "C",
@@ -543,9 +563,9 @@ const mcqData = [
         category: "Exam DB12",
         question: "A domain is atomic if elements of the domain are considered to be ____________ units.",
         options: {
-            A: "Indivisbile",
-            C: "Divisible",
+            A: "Indivisible",
             B: "Different",
+            C: "Divisible",
             D: "Constant"
         },
         answer: "A",
@@ -557,7 +577,9 @@ const mcqData = [
         question: "Which of the following are the five built-in functions provided by SQL?",
         options: {
             A: "SUM, AVG, MIN, MAX, SUB",
-            C: "COUNT, SUM, AVG, MAX, MIN"
+            B: "SUM, AVG, MIN, MAX, NAME",
+            C: "COUNT, SUM, AVG, MAX, MIN",
+            D: "SUM, AVG, SUB, DIV, MIN"
         },
         answer: "C",
         source: "Exam DB12 Cau 5"
@@ -568,8 +590,8 @@ const mcqData = [
         question: "Which of the following is valid SQL for an Index?",
         options: {
             A: "CHANGE INDEX ID",
-            C: "ADD INDEX ID",
             B: "CREATE INDEX ID",
+            C: "ADD INDEX ID",
             D: "REMOVE INDEX ID"
         },
         answer: "B",
@@ -581,8 +603,8 @@ const mcqData = [
         question: "The result of a SQL SELECT statement is a(n) ________ .",
         options: {
             A: "form",
-            C: "report",
             B: "file",
+            C: "report",
             D: "table"
         },
         answer: "D",
@@ -594,8 +616,8 @@ const mcqData = [
         question: "Which of the following is true concerning a procedure?",
         options: {
             A: "You do not create them with SQL.",
-            C: "They include procedural and SQL statements.",
             B: "They are the same thing as a function.",
+            C: "They include procedural and SQL statements.",
             D: "They do not need to have a unique name."
         },
         answer: "C",
@@ -607,7 +629,9 @@ const mcqData = [
         question: "SQL data definition commands make up a(n) ________ .",
         options: {
             A: "DDL",
-            C: "HTML"
+            B: "DML",
+            C: "HTML",
+            D: "XML"
         },
         answer: "A",
         source: "Exam DB12 Cau 9"
@@ -618,8 +642,8 @@ const mcqData = [
         question: "The SQL command to create a table is:",
         options: {
             A: "NEW TABLE",
-            C: "INSERT TABLE",
             B: "CREATE TABLE",
+            C: "INSERT TABLE",
             D: "MAKE TABLE"
         },
         answer: "B",
@@ -631,7 +655,9 @@ const mcqData = [
         question: "Which of the following is NOT a basic element of all versions of the E-R model?",
         options: {
             A: "Entities",
-            C: "Relationships"
+            B: "Primary keys",
+            C: "Relationships",
+            D: "Attributes"
         },
         answer: "B",
         source: "Exam DB12 Cau 11"
@@ -642,8 +668,8 @@ const mcqData = [
         question: "A subquery in an SQL SELECT statement:",
         options: {
             A: "Cannot have its results sorted using ORDER BY.",
-            C: "Can only be used with two tables.",
             B: "Can always be duplicated by a join.",
+            C: "Can only be used with two tables.",
             D: "Has a distinct form that cannot be duplicated by a join."
         },
         answer: "A",
@@ -655,8 +681,8 @@ const mcqData = [
         question: "The SQL keyword(s) ________ is used with wildcards.",
         options: {
             A: "IN and NOT IN",
-            C: "LIKE",
             B: "NOT IN",
+            C: "LIKE",
             D: "IN"
         },
         answer: "C",
@@ -668,8 +694,8 @@ const mcqData = [
         question: "Which of the following types of databases are the most common?",
         options: {
             A: "Enterprise",
-            C: "Workgroup",
             B: "Personal",
+            C: "Workgroup",
             D: "Department"
         },
         answer: "A",
@@ -681,8 +707,8 @@ const mcqData = [
         question: "Which one of the following is a set of one or more attributes taken collectively to uniquely identify a record?",
         options: {
             A: "Candidate key",
-            C: "Super key",
             B: "Sub key",
+            C: "Super key",
             D: "Foreign key"
         },
         answer: "C",
@@ -694,7 +720,9 @@ const mcqData = [
         question: "Which one of the following is a procedural language?",
         options: {
             A: "Relational algebra",
-            C: "Domain relational calculus"
+            B: "Query language",
+            C: "Domain relational calculus",
+            D: "Tuple relational calculus"
         },
         answer: "A",
         source: "Exam DB12 Cau 16"
@@ -705,8 +733,8 @@ const mcqData = [
         question: "The primary key is selected from the:",
         options: {
             A: "Composite keys",
-            C: "Candidate keys",
             B: "Determinants",
+            C: "Candidate keys",
             D: "Foreign keys"
         },
         answer: "C",
@@ -718,8 +746,8 @@ const mcqData = [
         question: "An attribute that names or identifies entity instances is a(n):",
         options: {
             A: "Attribute",
-            C: "Relationship",
             B: "Identifier",
+            C: "Relationship",
             D: "Entity"
         },
         answer: "B",
@@ -731,8 +759,8 @@ const mcqData = [
         question: "The command to eliminate a table from a database is:",
         options: {
             A: "DROP TABLE CUSTOMER;",
-            C: "DELETE TABLE CUSTOMER;",
             B: "REMOVE TABLE CUSTOMER;",
+            C: "DELETE TABLE CUSTOMER;",
             D: "UPDATE TABLE CUSTOMER;"
         },
         answer: "A",
@@ -757,7 +785,9 @@ const mcqData = [
         question: "A functional dependency is a relationship between or among:",
         options: {
             A: "Attributes",
-            C: "Rows"
+            B: "Tables",
+            C: "Rows",
+            D: "Relations"
         },
         answer: "A",
         source: "Exam DB12 Cau 21"
@@ -768,8 +798,8 @@ const mcqData = [
         question: "A relational database consists of a collection of",
         options: {
             A: "Fields",
-            C: "Tables",
             B: "Records",
+            C: "Tables",
             D: "Keys"
         },
         answer: "C",
@@ -781,7 +811,9 @@ const mcqData = [
         question: "________ is an open source DBMS product that runs on UNIX, Linux and Windows.",
         options: {
             A: "Sun ACCESS",
-            C: "JDBC/SQL"
+            B: "JSP/SQL",
+            C: "JDBC/SQL",
+            D: "MySQL"
         },
         answer: "D",
         source: "Exam DB12 Cau 23"
@@ -792,8 +824,8 @@ const mcqData = [
         question: "A key:",
         options: {
             A: "Identifies a row.",
-            C: "Identifies a column",
             B: "Must always be composed of two or more columns.",
+            C: "Identifies a column",
             D: "Can only be one column."
         },
         answer: "A",
@@ -805,8 +837,8 @@ const mcqData = [
         question: "Which of the following is a group of one or more attributes that uniquely identifies a row?",
         options: {
             A: "Key",
-            C: "Determinant",
             B: "Tuple",
+            C: "Determinant",
             D: "Relation"
         },
         answer: "A",
@@ -818,8 +850,8 @@ const mcqData = [
         question: "To remove duplicate rows from the results of an SQL SELECT statement, the ________ qualifier specified must be included.",
         options: {
             A: "DISTINCT",
-            C: "SINGLE",
             B: "UNIQUE",
+            C: "SINGLE",
             D: "ONLY"
         },
         answer: "A",
@@ -831,9 +863,9 @@ const mcqData = [
         question: "If attributes A and B determine attribute C, then it is also true that:",
         options: {
             A: "(A,B) is a composite determinant.",
-            C: "",
             B: "C is a determinant.",
-            D: "B →"
+            C: "A → C.",
+            D: "B → C."
         },
         answer: "A",
         source: "Exam DB12 Cau 27"
@@ -844,7 +876,9 @@ const mcqData = [
         question: "The HAVING clause does which of the following?",
         options: {
             A: "Acts like a WHERE clause but is used for rows rather than columns.",
-            C: "Acts like a WHERE clause but is used for groups rather than rows."
+            B: "Acts like a WHERE clause but is used for columns rather than groups.",
+            C: "Acts like a WHERE clause but is used for groups rather than rows.",
+            D: "Acts EXACTLY like a WHERE clause."
         },
         answer: "C",
         source: "Exam DB12 Cau 28"
@@ -855,8 +889,8 @@ const mcqData = [
         question: "What is not an advantage of stored procedures?",
         options: {
             A: "SQL can be optimized",
-            C: "Increased network traffic",
             B: "Greater security",
+            C: "Increased network traffic",
             D: "Code sharing"
         },
         answer: "C",
@@ -868,7 +902,9 @@ const mcqData = [
         question: "A CASE SQL statement is which of the following?",
         options: {
             A: "A way to establish an IF-THEN-ELSE in SQL.",
-            C: "A way to establish a data definition in SQL."
+            B: "A way to establish a loop in SQL.",
+            C: "A way to establish a data definition in SQL.",
+            D: "A way to establish an assignment in SQL."
         },
         answer: "A",
         source: "Exam DB12 Cau 30"
@@ -879,8 +915,8 @@ const mcqData = [
         question: "An attribute is a(n):",
         options: {
             A: "Column of a table.",
-            C: "Row of a table",
             B: "Two dimensional table",
+            C: "Row of a table",
             D: "Column of a table"
         },
         answer: "A",
@@ -892,8 +928,8 @@ const mcqData = [
         question: "The term attribute refers to a ___________ of a table.",
         options: {
             A: "Tuple",
-            C: "Key",
             B: "Column",
+            C: "Key",
             D: "Record"
         },
         answer: "B",
@@ -905,7 +941,9 @@ const mcqData = [
         question: "The Microsoft Access wildcards are ____ and ____ .",
         options: {
             A: "question mark (?); asterisk (*)",
-            C: "underscore(_); question mark (?)"
+            B: "asterisk (*); percent sign (%)",
+            C: "underscore(_); question mark (?)",
+            D: "percent sign (%); underscore (_)"
         },
         answer: "A",
         source: "Exam DB12 Cau 33"
@@ -916,7 +954,9 @@ const mcqData = [
         question: "The term _______ is used to refer to a row.",
         options: {
             A: "Field",
-            C: "Instance"
+            B: "Attribute",
+            C: "Instance",
+            D: "Tuple"
         },
         answer: "D",
         source: "Exam DB12 Cau 34"
@@ -927,8 +967,8 @@ const mcqData = [
         question: "SQL is:",
         options: {
             A: "A data sublanguage",
-            C: "A programming language",
             B: "A DBMS",
+            C: "A programming language",
             D: "An operating system"
         },
         answer: "A",
@@ -940,9 +980,9 @@ const mcqData = [
         question: "Which of the following is true concerning triggers?",
         options: {
             A: "You do not create them with SQL.",
-            C: "They execute against only some applications that access a database.",
             B: "They have an event, condition, and action.",
-            D: "They cannot cascade (cause another trigger to fire)."
+            C: "They execute against only some applications that access a database.",
+            D: "They cannot cascade."
         },
         answer: "B",
         source: "Exam DB12 Cau 36"
@@ -953,7 +993,9 @@ const mcqData = [
         question: "What is an SQL virtual table that is constructed from other tables?",
         options: {
             A: "Query results",
-            C: "A view"
+            B: "Another table",
+            C: "A view",
+            D: "A relation"
         },
         answer: "C",
         source: "Exam DB12 Cau 37"
@@ -964,7 +1006,9 @@ const mcqData = [
         question: "Which one of the following sorts rows in SQL?",
         options: {
             A: "ORDER BY",
-            C: "GROUP BY"
+            B: "ALIGN BY",
+            C: "GROUP BY",
+            D: "SORT BY"
         },
         answer: "A",
         source: "Exam DB12 Cau 38"
@@ -975,8 +1019,8 @@ const mcqData = [
         question: "The SQL keyword BETWEEN is used:",
         options: {
             A: "To limit the column displayed",
-            C: "For ranges",
             B: "Sort the results",
+            C: "For ranges",
             D: "As a wildcard"
         },
         answer: "C",
@@ -988,22 +1032,21 @@ const mcqData = [
         question: "Row is synonymous with the term:",
         options: {
             A: "Field",
-            C: "Record",
             B: "Column",
+            C: "Record",
             D: "Relation"
         },
         answer: "C",
         source: "Exam DB12 Cau 40"
-    }
-,
+    },
     {
         id: 251,
         category: "Exam DB13",
         question: "Which of the following is valid SQL for an Index?",
         options: {
             A: "CHANGE INDEX ID",
-            C: "CREATE INDEX ID",
             B: "ADD INDEX ID",
+            C: "CREATE INDEX ID",
             D: "REMOVE INDEX ID"
         },
         answer: "C",
@@ -1015,7 +1058,9 @@ const mcqData = [
         question: "The result of a SQL SELECT statement is a(n) ________ .",
         options: {
             A: "table",
-            C: "file"
+            B: "form",
+            C: "file",
+            D: "report"
         },
         answer: "A",
         source: "Exam DB13 Cau 2"
@@ -1026,8 +1071,8 @@ const mcqData = [
         question: "When using the SQL INSERT statement:",
         options: {
             A: "Rows can be modified according to criteria only.",
-            C: "Rows can either be inserted into a table one at a time or in groups.",
             B: "Rows can be inserted into a table only one at a time only.",
+            C: "Rows can either be inserted into a table one at a time or in groups.",
             D: "Rows cannot be copied in mass from one table to another only."
         },
         answer: "C",
@@ -1039,7 +1084,9 @@ const mcqData = [
         question: "When three or more AND and OR conditions are combined, it is easier to use the SQL keyword(s):",
         options: {
             A: "NOT IN",
-            C: "IN and NOT IN"
+            B: "IN",
+            C: "IN and NOT IN",
+            D: "LIKE"
         },
         answer: "C",
         source: "Exam DB13 Cau 4"
@@ -1050,8 +1097,8 @@ const mcqData = [
         question: "Which of the following is a correlated subquery?",
         options: {
             A: "Uses the result of an inner query to determine the processing of an inner query.",
-            C: "Uses the result of an outer query to determine the processing of an outer query.",
             B: "Uses the result of an inner query to determine the processing of an outer query.",
+            C: "Uses the result of an outer query to determine the processing of an outer query.",
             D: "Uses the result of an outer query to determine the processing of an inner query."
         },
         answer: "D",
@@ -1063,8 +1110,8 @@ const mcqData = [
         question: "Which is NOT one of the most common types of SQL CHECK constraints?",
         options: {
             A: "Comparing one column value to another within the same table",
-            C: "Range checks",
             B: "Lists of value",
+            C: "Range checks",
             D: "System date"
         },
         answer: "D",
@@ -1076,7 +1123,9 @@ const mcqData = [
         question: "An application where only one user accesses the database at a given time is an example of a(n) ________ .",
         options: {
             A: "Single-user database application",
-            C: "E-commerce database application"
+            B: "Data mining database application",
+            C: "E-commerce database application",
+            D: "Multiuser database application"
         },
         answer: "A",
         source: "Exam DB13 Cau 7"
@@ -1087,8 +1136,8 @@ const mcqData = [
         question: "The HAVING clause does which of the following?",
         options: {
             A: "Acts like a WHERE clause but is used for groups rather than rows.",
-            C: "Acts EXACTLY like a WHERE clause.",
             B: "Acts like a WHERE clause but is used for rows rather than columns.",
+            C: "Acts EXACTLY like a WHERE clause.",
             D: "Acts like a WHERE clause but is used for columns rather than groups."
         },
         answer: "A",
@@ -1100,8 +1149,8 @@ const mcqData = [
         question: "A functional dependency is a relationship between or among:",
         options: {
             A: "Relations",
-            C: "Tables",
             B: "Attributes",
+            C: "Tables",
             D: "Rows"
         },
         answer: "B",
@@ -1113,8 +1162,8 @@ const mcqData = [
         question: "Which of the following is not a restriction for a table to be a relation?",
         options: {
             A: "The columns must be ordered.",
-            C: "No two rows in a table may be identical.",
             B: "All of the entries in any column must be of the same kind.",
+            C: "No two rows in a table may be identical.",
             D: "The cells of the table must contain a single value."
         },
         answer: "A",
@@ -1126,7 +1175,9 @@ const mcqData = [
         question: "The command to remove rows from a table CUSTOMER is:",
         options: {
             A: "UPDATE FROM CUSTOMER ...",
-            C: "REMOVE FROM CUSTOMER ..."
+            B: "DROP FROM CUSTOMER ...",
+            C: "REMOVE FROM CUSTOMER ...",
+            D: "DELETE FROM CUSTOMER WHERE ..."
         },
         answer: "D",
         source: "Exam DB13 Cau 11"
@@ -1137,8 +1188,8 @@ const mcqData = [
         question: "Data administrators are responsible for:",
         options: {
             A: "Managing technical issues in the database environment.",
-            C: "Physical database design.",
             B: "Writing application programs.",
+            C: "Physical database design.",
             D: "Overall management of data resources in an organization."
         },
         answer: "D",
@@ -1150,8 +1201,8 @@ const mcqData = [
         question: "One solution to the multivalued dependency constraint problem is to:",
         options: {
             A: "Split the relation into two relations, each with a single theme.",
-            C: "Change the theme.",
             B: "Add a composite key.",
+            C: "Change the theme.",
             D: "Create a new theme."
         },
         answer: "A",
@@ -1163,8 +1214,8 @@ const mcqData = [
         question: "Creating a read-only database is a task that is ________ assigned to beginning database professionals.",
         options: {
             A: "Never",
-            C: "Commonly",
             B: "Always",
+            C: "Commonly",
             D: "Seldom"
         },
         answer: "D",
@@ -1176,8 +1227,8 @@ const mcqData = [
         question: "To remove a relation from an SQL database, we use the ______ command.",
         options: {
             A: "DELETE TABLE",
-            C: "DROP TABLE",
             B: "PURGE TABLE",
+            C: "DROP TABLE",
             D: "REMOVE TABLE"
         },
         answer: "C",
@@ -1189,8 +1240,8 @@ const mcqData = [
         question: "Some advantages of the database approach include all, but:",
         options: {
             A: "Minimal data redundancy.",
-            C: "Improved data consistency.",
             B: "Program-data dependency.",
+            C: "Improved data consistency.",
             D: "Improved data sharing."
         },
         answer: "B",
@@ -1202,8 +1253,8 @@ const mcqData = [
         question: "A domain is atomic if elements of the domain are considered to be ____________ units.",
         options: {
             A: "Divisible",
-            C: "Indivisbile",
             B: "Different",
+            C: "Indivisible",
             D: "Constant"
         },
         answer: "C",
@@ -1215,8 +1266,8 @@ const mcqData = [
         question: "An attribute in a relation is a foreign key if the _______ key from one relation is used as an attribute in that relation.",
         options: {
             A: "Sub",
-            C: "Candidate",
             B: "Super",
+            C: "Candidate",
             D: "Primary"
         },
         answer: "D",
@@ -1228,8 +1279,8 @@ const mcqData = [
         question: "To define what columns should be displayed in an SQL SELECT statement:",
         options: {
             A: "use USING to name the source table(s) and list the columns to be shown after WHERE.",
-            C: "use FROM to name the source table(s) and list the columns to be shown after SELECT.",
             B: "use USING to name the source table(s) and list the columns to be shown after SELECT.",
+            C: "use FROM to name the source table(s) and list the columns to be shown after SELECT.",
             D: "use SELECT to name the source table(s) and list the columns to be shown after USING."
         },
         answer: "C",
@@ -1241,7 +1292,9 @@ const mcqData = [
         question: "The following are components of a database except ________ .",
         options: {
             A: "reports",
-            C: "user data"
+            B: "metadata",
+            C: "user data",
+            D: "indexes"
         },
         answer: "A",
         source: "Exam DB13 Cau 20"
@@ -1252,8 +1305,8 @@ const mcqData = [
         question: "What is not an advantage of stored procedures?",
         options: {
             A: "Increased network traffic",
-            C: "Greater security",
             B: "SQL can be optimized",
+            C: "Greater security",
             D: "Code sharing"
         },
         answer: "A",
@@ -1277,9 +1330,9 @@ const mcqData = [
         category: "Exam DB13",
         question: "If attributes A and B determine attribute C, then it is also true that:",
         options: {
-            A: "B →",
-            C: "",
+            A: "B → C.",
             B: "C is a determinant.",
+            C: "A → C.",
             D: "(A,B) is a composite determinant."
         },
         answer: "D",
@@ -1291,7 +1344,9 @@ const mcqData = [
         question: "A recursive relationship is a relationship between an entity and ________ .",
         options: {
             A: "A subtype entity",
-            C: "An instance entity"
+            B: "An erchetype entity",
+            C: "An instance entity",
+            D: "Itself"
         },
         answer: "D",
         source: "Exam DB13 Cau 24"
@@ -1302,7 +1357,9 @@ const mcqData = [
         question: "The DROP TABLE statement:",
         options: {
             A: "Deletes the table structure along with the table data.",
-            C: "Is not an SQL statement."
+            B: "Works whether or not referential integrity constraints would be violated.",
+            C: "Is not an SQL statement.",
+            D: "Deletes the table structure only."
         },
         answer: "A",
         source: "Exam DB13 Cau 25"
@@ -1313,8 +1370,8 @@ const mcqData = [
         question: "A subquery in an SQL SELECT statement:",
         options: {
             A: "Can always be duplicated by a join.",
-            C: "Cannot have its results sorted using ORDER BY.",
             B: "Has a distinct form that cannot be duplicated by a join.",
+            C: "Cannot have its results sorted using ORDER BY.",
             D: "Can only be used with two tables."
         },
         answer: "C",
@@ -1326,7 +1383,9 @@ const mcqData = [
         question: "SQL data definition commands make up a(n) ________ .",
         options: {
             A: "DDL",
-            C: "DML"
+            B: "HTML",
+            C: "DML",
+            D: "XML"
         },
         answer: "A",
         source: "Exam DB13 Cau 27"
@@ -1337,7 +1396,9 @@ const mcqData = [
         question: "A key:",
         options: {
             A: "Can only be one column.",
-            C: "Identifies a column"
+            B: "Must always be composed of two or more columns.",
+            C: "Identifies a column",
+            D: "Identifies a row."
         },
         answer: "D",
         source: "Exam DB13 Cau 28"
@@ -1348,7 +1409,9 @@ const mcqData = [
         question: "The wildcard in a WHERE clause is useful when?",
         options: {
             A: "An exact match is necessary in a CREATE statement.",
-            C: "An exact match is necessary in a SELECT statement."
+            B: "An exact match is not possible in a SELECT statement.",
+            C: "An exact match is necessary in a SELECT statement.",
+            D: "An exact match is not possible in a CREATE statement."
         },
         answer: "B",
         source: "Exam DB13 Cau 29"
@@ -1359,7 +1422,9 @@ const mcqData = [
         question: "How many JDBC driver types does Sun define?",
         options: {
             A: "Four",
-            C: "One"
+            B: "Three",
+            C: "One",
+            D: "Two"
         },
         answer: "A",
         source: "Exam DB13 Cau 30"
@@ -1370,7 +1435,9 @@ const mcqData = [
         question: "Row is synonymous with the term:",
         options: {
             A: "Record",
-            C: "Column"
+            B: "Field",
+            C: "Column",
+            D: "Relation"
         },
         answer: "A",
         source: "Exam DB13 Cau 31"
@@ -1381,7 +1448,9 @@ const mcqData = [
         question: "The primary key is selected from the:",
         options: {
             A: "Determinants",
-            C: "Composite keys"
+            B: "Foreign keys",
+            C: "Composite keys",
+            D: "Candidate keys"
         },
         answer: "D",
         source: "Exam DB13 Cau 32"
@@ -1392,8 +1461,8 @@ const mcqData = [
         question: "SQL is:",
         options: {
             A: "An operating system",
-            C: "A programming language",
             B: "A DBMS",
+            C: "A programming language",
             D: "A data sublanguage"
         },
         answer: "D",
@@ -1405,8 +1474,8 @@ const mcqData = [
         question: "Metadata enables database designers and users to do all of the following except:",
         options: {
             A: "Understand what data exist",
-            C: "What the data mean",
             B: "Sample data",
+            C: "What the data mean",
             D: "What the fine distinctions are between similar data items."
         },
         answer: "B",
@@ -1418,7 +1487,9 @@ const mcqData = [
         question: "Entities can be associated with one another in which of the following?",
         options: {
             A: "Attributes",
-            C: "Entities"
+            B: "Relationships",
+            C: "Entities",
+            D: "Identifiers"
         },
         answer: "B",
         source: "Exam DB13 Cau 35"
@@ -1429,8 +1500,8 @@ const mcqData = [
         question: "A relational database consists of a collection of",
         options: {
             A: "Tables",
-            C: "Fields",
             B: "Records",
+            C: "Fields",
             D: "Keys"
         },
         answer: "A",
@@ -1442,8 +1513,8 @@ const mcqData = [
         question: "What MySQL property is used to create a surrogate key in MySQL?",
         options: {
             A: "AUTO_INCREMENT",
-            C: "SEQUENCE",
             B: "UNIQUE",
+            C: "SEQUENCE",
             D: "INDEX"
         },
         answer: "A",
@@ -1455,8 +1526,8 @@ const mcqData = [
         question: "Because it contains a description of its own structure, a database is considered to be ________ .",
         options: {
             A: "described",
-            C: "an application program",
             B: "self-describing",
+            C: "an application program",
             D: "metadata compatible"
         },
         answer: "B",
@@ -1481,1451 +1552,14 @@ const mcqData = [
         question: "Which of the following is NOT a type of SQL constraint?",
         options: {
             A: "FOREIGN KEY",
-            C: "UNIQUE",
             B: "PRIMARY KEY",
+            C: "UNIQUE",
             D: "ALTERNATE KEY"
         },
         answer: "D",
         source: "Exam DB13 Cau 40"
-    }
-    ,
-    {
-        id: 1,
-        category: "Chapter 1: Introduction",
-        question: "According to the slides, which of the following best describes a \"Database\"?",
-        options: {
-            A: "A special software application that interacts with users.",
-            B: "A collection of information organized so that it can be easily accessed, managed, and updated.",
-            C: "A set of integrity constraints buried in program code.",
-            D: "A program that lets users create and administer data."
-        },
-        answer: "B",
-        source: "Slide 5"
     },
-    {
-        id: 2,
-        category: "Chapter 1: Introduction",
-        question: "What does DBMS stand for?",
-        options: {
-            A: "Data Backup Management Service",
-            B: "Database Business Modeling System",
-            C: "Database Management System",
-            D: "Data Basic Maintenance Software"
-        },
-        answer: "C",
-        source: "Slide 6"
-    },
-    {
-        id: 3,
-        category: "Chapter 1: Introduction",
-        question: "Which of the following is NOT listed as a purpose or advantage of Database Systems compared to file processing systems?",
-        options: {
-            A: "To increase data redundancy and inconsistency.",
-            B: "To prevent data from loss.",
-            C: "To provide simultaneous access to data for many users.",
-            D: "To delimit access to data for different users (Security)."
-        },
-        answer: "A",
-        source: "Slide 7, 11"
-    },
-    {
-        id: 4,
-        category: "Chapter 1: Introduction",
-        question: "In the context of database disadvantages, what does \"Data redundancy\" mean?",
-        options: {
-            A: "Data is lost during a power outage.",
-            B: "Data is stored in multiple file formats resulting in duplication of information.",
-            C: "It is difficult to add new constraints to the data.",
-            D: "Multiple users are reading the same data at the same time."
-        },
-        answer: "B",
-        source: "Slide 11"
-    },
-    {
-        id: 5,
-        category: "Chapter 1: Introduction",
-        question: "\"Transfer of funds from one account to another should either complete or not happen at all.\" This example illustrates which concept?",
-        options: {
-            A: "Data isolation",
-            B: "Security problems",
-            C: "Atomicity of updates",
-            D: "Data redundancy"
-        },
-        answer: "C",
-        source: "Slide 12"
-    },
-    {
-        id: 6,
-        category: "Chapter 1: Introduction",
-        question: "Which level of data abstraction describes HOW the data are actually stored?",
-        options: {
-            A: "View level",
-            B: "Logical level",
-            C: "Physical level",
-            D: "User level"
-        },
-        answer: "C",
-        source: "Slide 18"
-    },
-    {
-        id: 7,
-        category: "Chapter 1: Introduction",
-        question: "Which level of data abstraction describes WHAT data are stored in the database and the relationships among them?",
-        options: {
-            A: "View level",
-            B: "Logical level",
-            C: "Physical level",
-            D: "Hardware level"
-        },
-        answer: "B",
-        source: "Slide 18"
-    },
-    {
-        id: 8,
-        category: "Chapter 1: Introduction",
-        question: "In the Relational Model, what is used to represent both data and the relationships among those data?",
-        options: {
-            A: "A collection of tables",
-            B: "A hierarchical tree",
-            C: "A set of objects",
-            D: "A network graph"
-        },
-        answer: "A",
-        source: "Slide 16"
-    },
-    {
-        id: 9,
-        category: "Chapter 1: Introduction",
-        question: "Which of the following data models is mainly used for database design?",
-        options: {
-            A: "Relational model",
-            B: "Entity-Relationship (ER) data model",
-            C: "Network model",
-            D: "Hierarchical model"
-        },
-        answer: "B",
-        source: "Slide 15"
-    },
-    {
-        id: 10,
-        category: "Chapter 1: Introduction",
-        question: "What is an RDBMS?",
-        options: {
-            A: "A program that lets users create, update, and administer a relational database.",
-            B: "A collection of conceptual tools for describing data semantics.",
-            C: "A system solely for backing up files.",
-            D: "A type of hardware used to store large collections of data."
-        },
-        answer: "A",
-        source: "Slide 19"
-    },
-    // Chapter 2: Database Design & ER Model
-    {
-        id: 11,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "Which phase of the database design process involves constructing an Entity Relationship Model (ERM) that is independent of any particular DBMS?",
-        options: {
-            A: "Physical Design",
-            B: "Logical Design",
-            C: "Conceptual Design",
-            D: "Requirements Analysis"
-        },
-        answer: "C",
-        source: "Slide 6, 37"
-    },
-    {
-        id: 12,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "In the context of database design, what does \"Logical Design\" primarily involve?",
-        options: {
-            A: "Creating the internal schema and file organization.",
-            B: "Mapping the conceptual model to a specific data model (e.g., Relational) of the chosen DBMS.",
-            C: "Collecting user requirements.",
-            D: "Writing SQL queries."
-        },
-        answer: "B",
-        source: "Slide 8, 352"
-    },
-    {
-        id: 13,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "What is an \"Entity\" in the ER model?",
-        options: {
-            A: "A specific database table row.",
-            B: "A person, place, object, event, or concept in the user environment about which the organization wishes to maintain data.",
-            C: "A relationship between two tables.",
-            D: "A characteristic or property of a user."
-        },
-        answer: "B",
-        source: "Slide 12, 385"
-    },
-    {
-        id: 14,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "Which of the following best describes a \"Weak Entity\"?",
-        options: {
-            A: "An entity that has too many attributes.",
-            B: "An entity that can exist independently of other entities.",
-            C: "An entity whose existence depends on another entity (identifying owner) and does not have a full identifier of its own.",
-            D: "An entity that participates in a many-to-many relationship."
-        },
-        answer: "C",
-        source: "Slide 16, 431"
-    },
-    {
-        id: 15,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "Which type of attribute can be divided into smaller subparts (e.g., Address divided into Street, City, State)?",
-        options: {
-            A: "Simple Attribute",
-            B: "Composite Attribute",
-            C: "Derived Attribute",
-            D: "Multivalued Attribute"
-        },
-        answer: "B",
-        source: "Slide 26, 550"
-    },
-    {
-        id: 16,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "An attribute that can be calculated from other attributes (e.g., calculating \"Age\" from \"Date of Birth\") is called a:",
-        options: {
-            A: "Stored Attribute",
-            B: "Key Attribute",
-            C: "Derived Attribute",
-            D: "Multivalued Attribute"
-        },
-        answer: "C",
-        source: "Slide 31, 610"
-    },
-    {
-        id: 17,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "How is a \"Multivalued Attribute\" typically represented in the notation described in the slides (or conceptualized)?",
-        options: {
-            A: "By a dashed line.",
-            B: "By a double oval or curly braces { }.",
-            C: "By a rectangle.",
-            D: "By a diamond shape."
-        },
-        answer: "B",
-        source: "Slide 32"
-    },
-    {
-        id: 18,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "What is a \"Recursive Relationship\" (or Unary Relationship)?",
-        options: {
-            A: "A relationship between two different entity types.",
-            B: "A relationship where an entity is related to itself (the same entity type).",
-            C: "A relationship involving three different entity types.",
-            D: "A relationship that no longer exists."
-        },
-        answer: "B",
-        source: "Slide 40, 753"
-    },
-    {
-        id: 19,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "In a binary relationship, if an entity in set A is associated with any number of entities in set B, and an entity in set B is associated with at most one entity in set A, the cardinality is:",
-        options: {
-            A: "One-to-One (1:1)",
-            B: "One-to-Many (1:N)",
-            C: "Many-to-Many (M:N)",
-            D: "Zero-to-Zero"
-        },
-        answer: "B",
-        source: "Slide 44, 813"
-    },
-    {
-        id: 20,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "What is an \"Associative Entity\" (or Gerund)?",
-        options: {
-            A: "An entity that replaces a many-to-many relationship and contains attributes specific to that relationship.",
-            B: "A weak entity that has no owner.",
-            C: "A supertype entity.",
-            D: "An attribute that acts like an entity."
-        },
-        answer: "A",
-        source: "Slide 38, 727"
-    },
-    {
-        id: 21,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "What does \"Mandatory Participation\" (Total Participation) mean?",
-        options: {
-            A: "The minimum cardinality is zero.",
-            B: "Only some entity occurrences participate in the relationship.",
-            C: "All entity occurrences must participate in the relationship (Minimum cardinality is one).",
-            D: "The maximum cardinality is many."
-        },
-        answer: "C",
-        source: "Slide 49, 875"
-    },
-    {
-        id: 22,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "In the Enhanced Entity Relationship (EER) model, what is \"Generalization\"?",
-        options: {
-            A: "A Top-Down process of defining subtypes from a supertype.",
-            B: "A Bottom-Up process of defining a more general entity type from a set of specialized entity types.",
-            C: "The process of deleting entities.",
-            D: "The process of normalizing tables."
-        },
-        answer: "B",
-        source: "Slide 68, 1137"
-    },
-    {
-        id: 23,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "What is the property that enables an entity subtype to inherit attributes and relationships from its supertype?",
-        options: {
-            A: "Specialization",
-            B: "Aggregation",
-            C: "Inheritance",
-            D: "Segmentation"
-        },
-        answer: "C",
-        source: "Slide 66, 1112"
-    },
-    {
-        id: 24,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "If a supertype instance must be a member of at least one subtype, this is known as:",
-        options: {
-            A: "Partial Completeness Rule",
-            B: "Total Completeness Rule",
-            C: "Disjoint Rule",
-            D: "Overlap Rule"
-        },
-        answer: "B",
-        source: "Slide 73, 1220"
-    },
-    {
-        id: 25,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "If a supertype instance can belong to more than one subtype simultaneously, which constraint applies?",
-        options: {
-            A: "Disjoint Rule",
-            B: "Overlap Rule",
-            C: "Partial Rule",
-            D: "Mandatory Rule"
-        },
-        answer: "B",
-        source: "Slide 77, 1274"
-    },
-    {
-        id: 26,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "Which symbol is used to represent the \"Disjoint\" constraint in an EER diagram?",
-        options: {
-            A: "The letter \"o\" inside the circle.",
-            B: "The letter \"d\" inside the circle.",
-            C: "A double line.",
-            D: "A single line."
-        },
-        answer: "B",
-        source: "Slide 77, 1274"
-    },
-    {
-        id: 27,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "Which attribute type is indicated by a double underline in the text's notation (typically associated with weak entities)?",
-        options: {
-            A: "Primary Identifier",
-            B: "Partial Identifier",
-            C: "Composite Attribute",
-            D: "Derived Attribute"
-        },
-        answer: "B",
-        source: "Slide 17, 440"
-    },
-    {
-        id: 28,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "What is the \"Degree\" of a relationship?",
-        options: {
-            A: "The number of attributes in the relationship.",
-            B: "The number of entity types that participate in the relationship.",
-            C: "The number of rows in the table.",
-            D: "The cardinality ratio."
-        },
-        answer: "B",
-        source: "Slide 40, 751"
-    },
-    {
-        id: 29,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "Which of the following is an example of a Ternary relationship?",
-        options: {
-            A: "Employee supervises Employee.",
-            B: "Student takes Class.",
-            C: "Employee works on Project using a Skill (Three entities associated).",
-            D: "Customer places Order."
-        },
-        answer: "C",
-        source: "Slide 40, 755"
-    },
-    {
-        id: 30,
-        category: "Chapter 2: Database Design & ER Model",
-        question: "In the Crow's Foot notation, what does a circle on the relationship line usually indicate?",
-        options: {
-            A: "Mandatory participation (Minimum 1).",
-            B: "Optional participation (Minimum 0).",
-            C: "A primary key.",
-            D: "A derived attribute."
-        },
-        answer: "B",
-        source: "Slide 46, 833"
-    },
-    // Chapter 2: Relational Algebra
-    {
-        id: 31,
-        category: "Chapter 2: Relational Algebra",
-        question: "What is Relational Algebra?",
-        options: {
-            A: "A procedural query language used to define valid SQL syntax.",
-            B: "A set of operations that take one or two relations as input and produce a new relation as their result.",
-            C: "A graphical representation of database tables.",
-            D: "A method for normalizing database tables."
-        },
-        answer: "B",
-        source: "Slide 3"
-    },
-    {
-        id: 32,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which of the following is classified as a Unary Operation in Relational Algebra?",
-        options: {
-            A: "Union (∪)",
-            B: "Cartesian Product (×)",
-            C: "Select (σ)",
-            D: "Join (⋈)"
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 33,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which of the following is classified as a Binary Operation?",
-        options: {
-            A: "Rename (ρ)",
-            B: "Project (Π)",
-            C: "Select (σ)",
-            D: "Union (∪)"
-        },
-        answer: "D",
-        source: "Slide 3"
-    },
-    {
-        id: 34,
-        category: "Chapter 2: Relational Algebra",
-        question: "The Select operation is denoted by which Greek letter?",
-        options: {
-            A: "Sigma (σ)",
-            B: "Pi (Π)",
-            C: "Rho (ρ)",
-            D: "Lambda (λ)"
-        },
-        answer: "A",
-        source: "Slide 3, 5"
-    },
-    {
-        id: 35,
-        category: "Chapter 2: Relational Algebra",
-        question: "What is the primary function of the Select (σ) operation?",
-        options: {
-            A: "To select certain columns from a table and discard others.",
-            B: "To select tuples (rows) that satisfy a given predicate.",
-            C: "To combine two relations into one.",
-            D: "To rename attributes in a relation."
-        },
-        answer: "B",
-        source: "Slide 5"
-    },
-    {
-        id: 36,
-        category: "Chapter 2: Relational Algebra",
-        question: "The Project operation is denoted by which Greek letter?",
-        options: {
-            A: "Sigma (σ)",
-            B: "Pi (Π)",
-            C: "Omega (Ω)",
-            D: "Theta (θ)"
-        },
-        answer: "B",
-        source: "Slide 3, 9"
-    },
-    {
-        id: 37,
-        category: "Chapter 2: Relational Algebra",
-        question: "What is the primary function of the Project (Π) operation?",
-        options: {
-            A: "To select certain columns from the table and discard the other columns.",
-            B: "To filter rows based on a condition.",
-            C: "To join two tables based on a common key.",
-            D: "To perform mathematical calculations on data."
-        },
-        answer: "A",
-        source: "Slide 9"
-    },
-    {
-        id: 38,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which of the following statements about the Project operation is TRUE?",
-        options: {
-            A: "It returns all rows including duplicates.",
-            B: "Duplicate rows are removed from the result, since relations are sets.",
-            C: "It operates on two relations simultaneously.",
-            D: "It is denoted by the symbol σ."
-        },
-        answer: "B",
-        source: "Slide 9"
-    },
-    {
-        id: 39,
-        category: "Chapter 2: Relational Algebra",
-        question: "In the Select operation, which logical connectives can be used to combine predicates?",
-        options: {
-            A: "IF, THEN, ELSE",
-            B: "AND (∧), OR (∨), NOT (¬)",
-            C: "UNION, INTERSECT, MINUS",
-            D: "XOR, NAND, NOR"
-        },
-        answer: "B",
-        source: "Slide 7"
-    },
-    {
-        id: 40,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which comparison operators are allowed in the Selection predicate?",
-        options: {
-            A: "only = and ≠",
-            B: "=, ≠, <, ≤, >, ≥",
-            C: "only < and >",
-            D: "==, !=, <>, ><"
-        },
-        answer: "B",
-        source: "Slide 7"
-    },
-    {
-        id: 41,
-        category: "Chapter 2: Relational Algebra",
-        question: "How would you represent a query to find instructors in the \"Physics\" department with a salary greater than $90,000?",
-        options: {
-            A: "σ_dept_name=\"Physics\" ∨ salary > 90000 (instructor)",
-            B: "Π_dept_name=\"Physics\" ∧ salary > 90000 (instructor)",
-            C: "σ_dept_name=\"Physics\" ∧ salary > 90000 (instructor)",
-            D: "instructor × σ_salary > 90000"
-        },
-        answer: "C",
-        source: "Slide 8"
-    },
-    {
-        id: 42,
-        category: "Chapter 2: Relational Algebra",
-        question: "The Rename operation is denoted by which symbol?",
-        options: {
-            A: "σ",
-            B: "Π",
-            C: "ρ (rho)",
-            D: "δ"
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 43,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which operation is used to combine two relations by including all tuples from both relations (removing duplicates)?",
-        options: {
-            A: "Intersection (∩)",
-            B: "Set Difference (−)",
-            C: "Union (∪)",
-            D: "Selection (σ)"
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 44,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which symbol represents the Cartesian Product operation?",
-        options: {
-            A: "×",
-            B: "÷",
-            C: "+",
-            D: "*"
-        },
-        answer: "A",
-        source: "Slide 3"
-    },
-    {
-        id: 45,
-        category: "Chapter 2: Relational Algebra",
-        question: "If relation R has 5 rows and relation S has 3 rows, how many rows will the Cartesian Product R × S have?",
-        options: {
-            A: "8",
-            B: "15",
-            C: "2",
-            D: "5"
-        },
-        answer: "B",
-        source: "Slide 3"
-    },
-    {
-        id: 46,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which operation returns tuples that are present in one relation but NOT in another?",
-        options: {
-            A: "Union (∪)",
-            B: "Intersection (∩)",
-            C: "Set Difference (−)",
-            D: "Cartesian Product (×)"
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 47,
-        category: "Chapter 2: Relational Algebra",
-        question: "The Intersection (∩) operation returns:",
-        options: {
-            A: "All tuples from both relations.",
-            B: "Tuples that are common to both relations.",
-            C: "Tuples unique to the first relation.",
-            D: "Tuples unique to the second relation."
-        },
-        answer: "B",
-        source: "Slide 3"
-    },
-    {
-        id: 48,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which of the following is NOT a fundamental unary operation?",
-        options: {
-            A: "Rename",
-            B: "Project",
-            C: "Union",
-            D: "Select"
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 49,
-        category: "Chapter 2: Relational Algebra",
-        question: "When performing a Project operation like Π_ID, name, salary (instructor), what happens to the dept_name column?",
-        options: {
-            A: "It is included in the result but empty.",
-            B: "It is used for sorting.",
-            C: "It is erased/discarded from the result.",
-            D: "It is renamed to ID."
-        },
-        answer: "C",
-        source: "Slide 10"
-    },
-    {
-        id: 50,
-        category: "Chapter 2: Relational Algebra",
-        question: "Relational algebra operations can be composed. This means:",
-        options: {
-            A: "The result of one operation can be used as input for another operation.",
-            B: "You can only perform one operation at a time.",
-            C: "Operations must be performed in alphabetical order.",
-            D: "Only binary operations can be combined."
-        },
-        answer: "A",
-        source: "Slide 11"
-    },
-    // Chapter 2: Relational Algebra - Practice Questions
-    {
-        id: 51,
-        category: "Chapter 2: Relational Algebra",
-        question: "Relational algebra is a __________ query language.",
-        options: {
-            A: "Object-oriented",
-            B: "Procedural",
-            C: "Non-procedural",
-            D: "Declarative"
-        },
-        answer: "B",
-        source: "Slide 1"
-    },
-    {
-        id: 52,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which of the following is NOT one of the six basic operators of relational algebra?",
-        options: {
-            A: "Select (σ)",
-            B: "Project (Π)",
-            C: "Join (⋈)",
-            D: "Union (∪)"
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 53,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which of the following operations is classified as a \"Unary Operation\"?",
-        options: {
-            A: "Union (∪)",
-            B: "Cartesian product (×)",
-            C: "Set difference (−)",
-            D: "Select (σ)"
-        },
-        answer: "D",
-        source: "Slide 3"
-    },
-    {
-        id: 54,
-        category: "Chapter 2: Relational Algebra",
-        question: "The Select operation is denoted by which Greek letter?",
-        options: {
-            A: "Rho (ρ)",
-            B: "Sigma (σ)",
-            C: "Pi (Π)",
-            D: "Lambda (λ)"
-        },
-        answer: "B",
-        source: "Slide 4"
-    },
-    {
-        id: 55,
-        category: "Chapter 2: Relational Algebra",
-        question: "What is the primary function of the Select operation?",
-        options: {
-            A: "To combine two relations.",
-            B: "To select tuples (rows) that satisfy a given predicate.",
-            C: "To rename attributes in a relation.",
-            D: "To select specific columns and discard others."
-        },
-        answer: "B",
-        source: "Slide 5"
-    },
-    {
-        id: 56,
-        category: "Chapter 2: Relational Algebra",
-        question: "In the expression σ_p(r), what does p represent?",
-        options: {
-            A: "The name of the relation.",
-            B: "The projection list.",
-            C: "The selection predicate.",
-            D: "The primary key."
-        },
-        answer: "C",
-        source: "Slide 6"
-    },
-    {
-        id: 57,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which logical connectives can be used to combine predicates in the Select operation?",
-        options: {
-            A: "∧ (and), ∨ (or), ¬ (not)",
-            B: "∩ (intersection), ∪ (union)",
-            C: "+ (plus), − (minus)",
-            D: "∈ (in), ∉ (not in)"
-        },
-        answer: "A",
-        source: "Slide 7"
-    },
-    {
-        id: 58,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which operation is denoted by the Greek letter Pi (Π)?",
-        options: {
-            A: "Selection",
-            B: "Projection",
-            C: "Cartesian Product",
-            D: "Rename"
-        },
-        answer: "B",
-        source: "Slide 8"
-    },
-    {
-        id: 59,
-        category: "Chapter 2: Relational Algebra",
-        question: "The Project operation allows you to:",
-        options: {
-            A: "Select rows based on a condition.",
-            B: "Combine data from two tables.",
-            C: "Select certain columns (attributes) and discard the others.",
-            D: "Rename the relation."
-        },
-        answer: "C",
-        source: "Slide 9"
-    },
-    {
-        id: 60,
-        category: "Chapter 2: Relational Algebra",
-        question: "How does the Project operation handle duplicate rows in the result?",
-        options: {
-            A: "It keeps all duplicates.",
-            B: "It removes duplicate rows since relations are sets.",
-            C: "It returns an error if duplicates exist.",
-            D: "It asks the user what to do."
-        },
-        answer: "B",
-        source: "Slide 10"
-    },
-    {
-        id: 61,
-        category: "Chapter 2: Relational Algebra",
-        question: "The result of a relational algebra operation is always:",
-        options: {
-            A: "A single value.",
-            B: "A list of variables.",
-            C: "A relation (table).",
-            D: "A graph."
-        },
-        answer: "C",
-        source: "Slide 11"
-    },
-    {
-        id: 62,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which operation is used to combine two relations r and s into a single relation containing all tuples that are in r, in s, or in both?",
-        options: {
-            A: "Intersection (r ∩ s)",
-            B: "Set Difference (r − s)",
-            C: "Union (r ∪ s)",
-            D: "Selection (σ)"
-        },
-        answer: "C",
-        source: "Slide 12"
-    },
-    {
-        id: 63,
-        category: "Chapter 2: Relational Algebra",
-        question: "For a Union operation (r ∪ s) to be valid, which condition must be met?",
-        options: {
-            A: "r and s must have different numbers of attributes.",
-            B: "r and s must have the same number of attributes and compatible domains.",
-            C: "r must be a subset of s.",
-            D: "The names of the attributes must be identical."
-        },
-        answer: "B",
-        source: "Slide 13"
-    },
-    {
-        id: 64,
-        category: "Chapter 2: Relational Algebra",
-        question: "The Set Difference operation (r − s) returns:",
-        options: {
-            A: "Tuples that are in both r and s.",
-            B: "Tuples that are in s but not in r.",
-            C: "Tuples that are in r but not in s.",
-            D: "All tuples from both relations."
-        },
-        answer: "C",
-        source: "Slide 14"
-    },
-    {
-        id: 65,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which symbol represents the Cartesian Product operation?",
-        options: {
-            A: "×",
-            B: "÷",
-            C: "∪",
-            D: "⋈"
-        },
-        answer: "A",
-        source: "Slide 15"
-    },
-    {
-        id: 66,
-        category: "Chapter 2: Relational Algebra",
-        question: "If relation r has 2 rows and relation s has 3 rows, how many rows will the Cartesian product r × s have?",
-        options: {
-            A: "5",
-            B: "6",
-            C: "2",
-            D: "3"
-        },
-        answer: "B",
-        source: "Slide 16"
-    },
-    {
-        id: 67,
-        category: "Chapter 2: Relational Algebra",
-        question: "The Rename operation is denoted by the Greek letter:",
-        options: {
-            A: "Sigma (σ)",
-            B: "Pi (Π)",
-            C: "Rho (ρ)",
-            D: "Beta (β)"
-        },
-        answer: "C",
-        source: "Slide 17"
-    },
-    {
-        id: 68,
-        category: "Chapter 2: Relational Algebra",
-        question: "What is the syntax for renaming a relation r to x?",
-        options: {
-            A: "σ_x(r)",
-            B: "Π_x(r)",
-            C: "ρ_x(r)",
-            D: "r → x"
-        },
-        answer: "C",
-        source: "Slide 18"
-    },
-    {
-        id: 69,
-        category: "Chapter 2: Relational Algebra",
-        question: "Which of the following is a Binary Operation (takes two relations as input)?",
-        options: {
-            A: "Select",
-            B: "Project",
-            C: "Rename",
-            D: "Union"
-        },
-        answer: "D",
-        source: "Slide 19"
-    },
-    {
-        id: 70,
-        category: "Chapter 2: Relational Algebra",
-        question: "The ability to use the result of one relational operation as the input for another is called:",
-        options: {
-            A: "Normalization",
-            B: "Composition",
-            C: "Decomposition",
-            D: "Aggregation"
-        },
-        answer: "B",
-        source: "Slide 20"
-    },
-    // Chapter 3: Normalization & Functional Dependencies
-    {
-        id: 71,
-        category: "Chapter 3: Normalization & FD",
-        question: "What is the primary process for deciding which attributes should be grouped together in a relation to remove anomalies?",
-        options: {
-            A: "Indexing",
-            B: "Normalization",
-            C: "Aggregation",
-            D: "Denormalization"
-        },
-        answer: "B",
-        source: "Slide 3"
-    },
-    {
-        id: 72,
-        category: "Chapter 3: Normalization & FD",
-        question: "Which of the following is NOT a purpose of normalization stated in the slides?",
-        options: {
-            A: "To minimize data redundancy.",
-            B: "To simplify the enforcement of referential integrity constraints.",
-            C: "To maximize the storage space used by the database.",
-            D: "To make it easier to maintain data (insert, update, delete)."
-        },
-        answer: "C",
-        source: "Slide 4"
-    },
-    {
-        id: 73,
-        category: "Chapter 3: Normalization & FD",
-        question: "What is \"Data Redundancy\"?",
-        options: {
-            A: "The process of deleting data.",
-            B: "The duplication of the same data in the table.",
-            C: "The unique identification of rows.",
-            D: "The connection between two tables."
-        },
-        answer: "B",
-        source: "Slide 5"
-    },
-    {
-        id: 74,
-        category: "Chapter 3: Normalization & FD",
-        question: "Which type of anomaly occurs when adding new rows forces the user to create duplicate data?",
-        options: {
-            A: "Insertion Anomaly",
-            B: "Deletion Anomaly",
-            C: "Modification Anomaly",
-            D: "Selection Anomaly"
-        },
-        answer: "A",
-        source: "Slide 6"
-    },
-    {
-        id: 75,
-        category: "Chapter 3: Normalization & FD",
-        question: "Which type of anomaly occurs when deleting rows causes a loss of data that would be needed for other future rows?",
-        options: {
-            A: "Insertion Anomaly",
-            B: "Deletion Anomaly",
-            C: "Modification Anomaly",
-            D: "Projection Anomaly"
-        },
-        answer: "B",
-        source: "Slide 6"
-    },
-    {
-        id: 76,
-        category: "Chapter 3: Normalization & FD",
-        question: "If changing data in one row forces changes to other rows because of duplication, this is called a(n):",
-        options: {
-            A: "Insertion Anomaly",
-            B: "Deletion Anomaly",
-            C: "Modification Anomaly",
-            D: "Integrity Anomaly"
-        },
-        answer: "C",
-        source: "Slide 6"
-    },
-    {
-        id: 77,
-        category: "Chapter 3: Normalization & FD",
-        question: "A Functional Dependency A → B means:",
-        options: {
-            A: "Attribute B determines the value of attribute A.",
-            B: "For each value of A, there is only one corresponding value of B.",
-            C: "A and B are unrelated.",
-            D: "A is the dependent attribute and B is the determinant."
-        },
-        answer: "B",
-        source: "Slide 11"
-    },
-    {
-        id: 78,
-        category: "Chapter 3: Normalization & FD",
-        question: "In the functional dependency A → B, the attribute A (left-hand side) is called the:",
-        options: {
-            A: "Dependent",
-            B: "Determinant",
-            C: "Relation",
-            D: "Key"
-        },
-        answer: "B",
-        source: "Slide 15"
-    },
-    {
-        id: 79,
-        category: "Chapter 3: Normalization & FD",
-        question: "Which type of dependency occurs when the determinant is only part of the primary key (i.e., a proper subset of the key determines a non-prime attribute)?",
-        options: {
-            A: "Full Functional Dependency",
-            B: "Partial Functional Dependency",
-            C: "Transitive Functional Dependency",
-            D: "Trivial Dependency"
-        },
-        answer: "B",
-        source: "Slide 17"
-    },
-    {
-        id: 80,
-        category: "Chapter 3: Normalization & FD",
-        question: "If X → Y, Y → Z, and X is the primary key, then X → Z is considered a __________ dependency.",
-        options: {
-            A: "Partial",
-            B: "Full",
-            C: "Transitive",
-            D: "Reflexive"
-        },
-        answer: "C",
-        source: "Slide 17"
-    },
-    {
-        id: 81,
-        category: "Chapter 3: Normalization & FD",
-        question: "Which of Armstrong's Axioms states: \"If Y is a subset of X (X ⊇ Y), then X → Y\"?",
-        options: {
-            A: "Reflexivity",
-            B: "Augmentation",
-            C: "Transitivity",
-            D: "Union"
-        },
-        answer: "A",
-        source: "Slide 21"
-    },
-    {
-        id: 82,
-        category: "Chapter 3: Normalization & FD",
-        question: "Which of Armstrong's Axioms states: \"If X → Y, then XZ → YZ\"?",
-        options: {
-            A: "Reflexivity",
-            B: "Augmentation",
-            C: "Transitivity",
-            D: "Decomposition"
-        },
-        answer: "B",
-        source: "Slide 21"
-    },
-    {
-        id: 83,
-        category: "Chapter 3: Normalization & FD",
-        question: "The Union rule derived from Armstrong's Axioms states: \"If X → Y and X → Z, then __________\"",
-        options: {
-            A: "X → Y",
-            B: "X → Z",
-            C: "X → YZ",
-            D: "Y → Z"
-        },
-        answer: "C",
-        source: "Slide 22"
-    },
-    {
-        id: 84,
-        category: "Chapter 3: Normalization & FD",
-        question: "What is the \"Closure\" of a set of attributes X (denoted as X⁺)?",
-        options: {
-            A: "The set of all attributes in the relation.",
-            B: "The set of all primary keys.",
-            C: "The set of all attributes that are functionally determined by X.",
-            D: "The number of dependencies in the relation."
-        },
-        answer: "C",
-        source: "Slide 24"
-    },
-    {
-        id: 85,
-        category: "Chapter 3: Normalization & FD",
-        question: "A set of attributes that uniquely determines all the attributes of a relation is known as a:",
-        options: {
-            A: "Foreign Key",
-            B: "Partial Key",
-            C: "Super Key",
-            D: "Dependent Key"
-        },
-        answer: "C",
-        source: "Slide 31"
-    },
-    {
-        id: 86,
-        category: "Chapter 3: Normalization & FD",
-        question: "What distinguishes a Candidate Key from a Super Key?",
-        options: {
-            A: "A Candidate Key must be a single attribute.",
-            B: "A Candidate Key is a minimal Super Key (no proper subset is a Super Key).",
-            C: "A Candidate Key allows null values.",
-            D: "There is no difference."
-        },
-        answer: "B",
-        source: "Slide 32"
-    },
-    {
-        id: 87,
-        category: "Chapter 3: Normalization & FD",
-        question: "When finding candidate keys, if an attribute never appears on the right-hand side of any functional dependency, it:",
-        options: {
-            A: "Must be part of every candidate key.",
-            B: "Cannot be part of any candidate key.",
-            C: "Is a derived attribute.",
-            D: "Is a redundant attribute."
-        },
-        answer: "A",
-        source: "Slide 35"
-    },
-    {
-        id: 88,
-        category: "Chapter 3: Normalization & FD",
-        question: "Which axiom is described by: \"If X → YZ, then X → Y and X → Z\"?",
-        options: {
-            A: "Union",
-            B: "Decomposition",
-            C: "Pseudo transitivity",
-            D: "Extension"
-        },
-        answer: "B",
-        source: "Slide 22"
-    },
-    {
-        id: 89,
-        category: "Chapter 3: Normalization & FD",
-        question: "A → B is a Full Functional Dependency if:",
-        options: {
-            A: "B depends on a subset of A.",
-            B: "B is fully functionally dependent on A, but not on any proper subset of A.",
-            C: "A depends on B.",
-            D: "A and B are the same attribute."
-        },
-        answer: "B",
-        source: "Slide 17"
-    },
-    {
-        id: 90,
-        category: "Chapter 3: Normalization & FD",
-        question: "Ideally, a well-structured relation allows users to insert, delete, and update rows without causing:",
-        options: {
-            A: "Data Redundancy",
-            B: "Normalization",
-            C: "Functional Dependencies",
-            D: "Primary Keys"
-        },
-        answer: "A",
-        source: "Slide 5"
-    },
-    // Chapter 3: Normal Forms (1NF, 2NF, 3NF, BCNF)
-    {
-        id: 91,
-        category: "Chapter 3: Normal Forms",
-        question: "What is the fundamental requirement for a relation to be in First Normal Form (1NF)?",
-        options: {
-            A: "It must have a composite primary key.",
-            B: "It must not have any transitive dependencies.",
-            C: "It must not have any multivalued attributes or repeating groups (values must be atomic).",
-            D: "It must be in 2NF."
-        },
-        answer: "C",
-        source: "Slide 5"
-    },
-    {
-        id: 92,
-        category: "Chapter 3: Normal Forms",
-        question: "If a table contains a cell with multiple phone numbers for a single student (e.g., \"0905123, 0905456\"), which normal form does it violate?",
-        options: {
-            A: "1NF",
-            B: "2NF",
-            C: "3NF",
-            D: "BCNF"
-        },
-        answer: "A",
-        source: "Slide 5, 6"
-    },
-    {
-        id: 93,
-        category: "Chapter 3: Normal Forms",
-        question: "From a structural point of view, which statement is true regarding the hierarchy of normal forms?",
-        options: {
-            A: "1NF is better than 2NF.",
-            B: "2NF is better than 3NF.",
-            C: "3NF is better than 2NF.",
-            D: "Unnormalized data is better than 1NF."
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 94,
-        category: "Chapter 3: Normal Forms",
-        question: "A relation is in Second Normal Form (2NF) if it is in 1NF and:",
-        options: {
-            A: "It has no transitive dependencies.",
-            B: "It has no partial dependencies.",
-            C: "It has no multivalued attributes.",
-            D: "It has a single-attribute primary key."
-        },
-        answer: "B",
-        source: "Slide 11"
-    },
-    {
-        id: 95,
-        category: "Chapter 3: Normal Forms",
-        question: "A Partial Functional Dependency exists when:",
-        options: {
-            A: "A non-key attribute is dependent on another non-key attribute.",
-            B: "A non-key attribute is dependent on the whole primary key.",
-            C: "A non-key attribute is dependent on part (but not all) of a composite primary key.",
-            D: "A key attribute depends on a non-key attribute."
-        },
-        answer: "C",
-        source: "Slide 11"
-    },
-    {
-        id: 96,
-        category: "Chapter 3: Normal Forms",
-        question: "If a relation has a Primary Key consisting of a single attribute, which Normal Form condition is automatically met (provided it is already in 1NF)?",
-        options: {
-            A: "2NF",
-            B: "3NF",
-            C: "BCNF",
-            D: "4NF"
-        },
-        answer: "A",
-        source: "Slide 11"
-    },
-    {
-        id: 97,
-        category: "Chapter 3: Normal Forms",
-        question: "In the functional dependency diagram for a table with Primary Key (OrderID, ProductID), if ProductName depends only on ProductID, this is an example of:",
-        options: {
-            A: "Full functional dependency.",
-            B: "Transitive dependency.",
-            C: "Partial dependency.",
-            D: "Trivial dependency."
-        },
-        answer: "C",
-        source: "Slide 12"
-    },
-    {
-        id: 98,
-        category: "Chapter 3: Normal Forms",
-        question: "To convert a relation from 1NF to 2NF, you must:",
-        options: {
-            A: "Remove transitive dependencies by creating new tables.",
-            B: "Remove partial dependencies by decomposing the relation into new relations where non-key attributes depend on the full key.",
-            C: "Remove repeating groups.",
-            D: "Define a primary key."
-        },
-        answer: "B",
-        source: "Slide 13"
-    },
-    {
-        id: 99,
-        category: "Chapter 3: Normal Forms",
-        question: "A relation is in Third Normal Form (3NF) if it is in 2NF and:",
-        options: {
-            A: "It has no repeating groups.",
-            B: "It has no partial dependencies.",
-            C: "It has no transitive dependencies.",
-            D: "It has no determinants."
-        },
-        answer: "C",
-        source: "Slide 15"
-    },
-    {
-        id: 100,
-        category: "Chapter 3: Normal Forms",
-        question: "A Transitive Dependency exists when:",
-        options: {
-            A: "A → B and B → C, so A → C (where A is the Primary Key).",
-            B: "Part of the key determines a non-key attribute.",
-            C: "A non-key attribute determines part of the primary key.",
-            D: "The primary key determines all attributes."
-        },
-        answer: "A",
-        source: "Slide 15"
-    },
-    {
-        id: 101,
-        category: "Chapter 3: Normal Forms",
-        question: "If a table contains attributes Student_ID (Key), Major, and Dept_Head, and Major determines Dept_Head, which normal form is violated?",
-        options: {
-            A: "1NF",
-            B: "2NF",
-            C: "3NF",
-            D: "None"
-        },
-        answer: "C",
-        source: "Slide 16"
-    },
-    {
-        id: 102,
-        category: "Chapter 3: Normal Forms",
-        question: "What is the typical goal for business database design regarding normalization?",
-        options: {
-            A: "1NF is sufficient.",
-            B: "2NF is sufficient.",
-            C: "3NF is usually sufficient.",
-            D: "BCNF is always required."
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 103,
-        category: "Chapter 3: Normal Forms",
-        question: "In the normalization process, which step comes immediately after removing partial dependencies?",
-        options: {
-            A: "1NF",
-            B: "2NF",
-            C: "3NF",
-            D: "4NF"
-        },
-        answer: "C",
-        source: "Slide 4"
-    },
-    {
-        id: 104,
-        category: "Chapter 3: Normal Forms",
-        question: "Boyce-Codd Normal Form (BCNF) is a special case of which normal form?",
-        options: {
-            A: "1NF",
-            B: "2NF",
-            C: "3NF",
-            D: "4NF"
-        },
-        answer: "C",
-        source: "Slide 20"
-    },
-    {
-        id: 105,
-        category: "Chapter 3: Normal Forms",
-        question: "A relation is in BCNF if and only if:",
-        options: {
-            A: "Every determinant is a candidate key.",
-            B: "Every candidate key is a determinant.",
-            C: "It is in 2NF.",
-            D: "It has no composite keys."
-        },
-        answer: "A",
-        source: "Slide 20"
-    },
-    {
-        id: 106,
-        category: "Chapter 3: Normal Forms",
-        question: "BCNF handles anomalies that are not handled by 3NF. These anomalies usually occur when:",
-        options: {
-            A: "A table has a single candidate key.",
-            B: "A table has multiple overlapping candidate keys.",
-            C: "A table has no primary key.",
-            D: "A table has only one attribute."
-        },
-        answer: "B",
-        source: "Slide 20"
-    },
-    {
-        id: 107,
-        category: "Chapter 3: Normal Forms",
-        question: "If a relation is in BCNF, it is also automatically in:",
-        options: {
-            A: "4NF",
-            B: "3NF",
-            C: "5NF",
-            D: "Reverse 1NF"
-        },
-        answer: "B",
-        source: "Slide 20"
-    },
-    {
-        id: 108,
-        category: "Chapter 3: Normal Forms",
-        question: "Consider the dependency: A → B. If A is NOT a candidate key, but the relation is in 3NF, this suggests:",
-        options: {
-            A: "B must be a prime attribute (part of a candidate key).",
-            B: "The relation is already in BCNF.",
-            C: "It is a partial dependency.",
-            D: "It is a multivalued dependency."
-        },
-        answer: "A",
-        source: "BCNF vs 3NF context"
-    },
-    {
-        id: 109,
-        category: "Chapter 3: Normal Forms",
-        question: "Why might the highest level of normalization (e.g., BCNF or 4NF) not always be desirable?",
-        options: {
-            A: "It takes too much storage space.",
-            B: "It simplifies the database design too much.",
-            C: "It creates too many tables, potentially requiring complex joins that affect performance.",
-            D: "It increases data redundancy."
-        },
-        answer: "C",
-        source: "Slide 3"
-    },
-    {
-        id: 110,
-        category: "Chapter 3: Normal Forms",
-        question: "Which of the following is NOT a valid anomaly that normalization aims to eliminate?",
-        options: {
-            A: "Insertion Anomaly",
-            B: "Deletion Anomaly",
-            C: "Modification (Update) Anomaly",
-            D: "Retrieval Anomaly"
-        },
-        answer: "D",
-        source: "Slide 9"
-    },
-    // Chapter 4: Introduction to SQL & DDL/DML
-    {
+{
         id: 111,
         category: "Chapter 4: SQL & DDL/DML",
         question: "What does SQL stand for?",
@@ -3722,3 +2356,5 @@ function getQuestionsByCategory(category) {
     }
     return mcqData.filter(q => q.category === category);
 }
+
+

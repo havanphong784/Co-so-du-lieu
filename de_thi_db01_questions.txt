@@ -1,0 +1,286 @@
+Phần câu hỏi:
+Câu 1:
+A. Four
+B. Three
+C. Two
+D. One
+
+Câu 2:
+A. The LIMIT constraint
+B. The COUNT constraint
+C. The VALUE constraint
+D. The CHECK constraint
+
+Câu 3:
+A. Both have to be called to operate.
+B. Both are stored in the database.
+C. Both consist of procedural code.
+D. Both run automatically.
+
+Câu 4:
+A. Writing application programs.
+B. Managing technical issues in the database environment.
+C. Overall management of data resources in an organization.
+D. Physical database design.
+
+Câu 5:
+A. Fourth step
+B. Second step
+C. Third step
+D. First step
+
+Câu 6:
+A. Identifier
+B. Entity
+C. Attribute
+D. Relationship
+
+Câu 7:
+A. Structured Query Language
+B. Sequential Question Language
+C. Structured Question Language
+D. Sequential Query Language
+
+Câu 8:
+A. HTML
+B. XML
+C. DDL
+D. DML
+
+Câu 9:
+A. Fields
+B. Keys
+C. Tables
+D. Records
+
+Câu 10:
+A. Microsoft Access
+B. SQL
+C. DBase
+D. Oracle
+
+Câu 11:
+A. Split the relation into two relations, each with a single theme.
+B. Create a new theme.
+C. Change the theme.
+D. Add a composite key.
+
+Câu 12:
+A. Deletes the table structure along with the table data.
+B. Deletes the table structure only.
+C. Is not an SQL statement.
+D. Works whether or not referential integrity constraints would be violated.
+
+Câu 13:
+A. Entities
+B. Identifiers
+C. Attributes
+D. Relationships
+
+Câu 14:
+A. ORDER BY
+B. WHERE
+C. GROUP BY
+D. FROM
+
+Câu 15:
+A. What the data mean
+B. Understand what data exist
+C. What the fine distinctions are between similar data items
+D. Sample data
+
+Câu 16:
+A. Relationships
+B. Identifiers
+C. Entities
+D. Attributes
+
+Câu 17:
+A. CREATE VIEW
+B. NEW VIEW
+C. MAKE VIEW
+D. INSERT VIEW
+
+Câu 18:
+A. Tuple
+B. Key
+C. Relation
+D. Determinant
+
+Câu 19:
+A. Hard-coded SQL statements in a procedure.
+B. Hard-coded SQL statements in a program language such as Java.
+C. Hard-coded SQL statements in a trigger.
+D. The process of making an application capable of generating specific SQL code on the fly.
+
+Câu 20:
+A. A virtual table that can be accessed via SQL commands.
+B. A base table that can be accessed via SQL commands.
+C. A virtual table that cannot be accessed via SQL commands.
+D. A base table that cannot be accessed via SQL commands.
+
+Câu 21:
+A. ALIGN BY
+B. ORDER BY
+C. SORT BY
+D. GROUP BY
+
+Câu 22:
+A. Row
+B. Column
+C. Key
+D. Entry
+
+Câu 23:
+A. Another table
+B. Query results
+C. A relation
+D. A view
+
+Câu 24:
+A. Tuple relational calculus
+B. Relational algebra
+C. Domain relational calculus
+D. Query language
+
+Câu 25:
+A. Cannot have its results sorted using ORDER BY.
+B. Has a distinct form that cannot be duplicated by a join.
+C. Can only be used with two tables.
+D. Can always be duplicated by a join.
+
+Câu 26:
+A. Table
+B. File
+C. Report
+D. Form
+
+Câu 27:
+A. INSERT
+B. MAKE
+C. CREATE
+D. NEW
+
+Câu 28:
+A. IN
+B. LIKE
+C. NOT IN
+D. IN and NOT IN
+
+Câu 29:
+A. The general-purpose remarks column problem
+B. The missing values problem
+C. The inconsistent values problem
+D. The multivalue, multicolumn problem
+
+Câu 30:
+A. REMOVE TABLE CUSTOMER;
+B. DROP TABLE CUSTOMER;
+C. DELETE TABLE CUSTOMER;
+D. UPDATE TABLE CUSTOMER;
+
+Câu 31:
+A. Query
+B. Structural
+C. Relational
+D. Compiler
+
+Câu 32:
+A. Record
+B. Column
+C. Relation
+D. Field
+
+Câu 33:
+A. question mark (?); asterisk (*)
+B. underscore(_); question mark (?)
+C. percent sign (%); underscore (_)
+D. asterisk (*); percent sign (%)
+
+Câu 34:
+A. The columns must be ordered.
+B. No two rows in a table may be identical.
+C. The cells of the table must contain a single value.
+D. All of the entries in any column must be of the same kind.
+
+Câu 35:
+A. Candidate key
+B. Foreign key
+C. Sub key
+D. Super key
+
+Câu 36:
+A. Code sharing
+B. Greater security
+C. SQL can be optimized
+D. Increased network traffic
+
+Câu 37:
+A. A DBMS
+B. An operating system
+C. A data sublanguage
+D. A programming language
+
+Câu 38:
+A. Column
+B. Three dimensional table
+C. Two dimensional table
+D. One dimensional table
+
+Câu 39:
+A. Department
+B. Workgroup
+C. Personal
+D. Enterprise
+
+Câu 40:
+A. Department
+B. Name
+C. Street
+D. Id
+Phần đáp án:
+1 A
+2 D
+3 B
+4 C
+5 C
+6 A
+7 A
+8 C
+9 C
+10 B
+11 A
+12 A
+13 C
+14 A
+15 D
+16 A
+17 A
+18 B
+19 B
+20 A
+21 B
+22 A
+23 D
+24 B
+25 A
+26 A
+27 A
+28 D
+29 D
+30 B
+31 A
+32 C
+33 A
+34 A
+35 D
+36
+D
+37
+C
+38
+C
+39
+D
+40
+D

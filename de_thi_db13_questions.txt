@@ -1,0 +1,285 @@
+Câu 1:
+A. CHANGE INDEX ID
+B. ADD INDEX ID
+C. CREATE INDEX ID
+D. REMOVE INDEX ID
+
+Câu 2:
+A. table
+B. form
+C. file
+D. report
+
+Câu 3:
+A. Rows can be modified according to criteria only.
+B. Rows can be inserted into a table only one at a time only.
+C. Rows can either be inserted into a table one at a time or in groups.
+D. Rows cannot be copied in mass from one table to another only.
+
+Câu 4:
+A. NOT IN
+B. IN
+C. IN and NOT IN
+D. LIKE
+
+Câu 5:
+A. Uses the result of an inner query to determine the processing of an inner query.
+B. Uses the result of an inner query to determine the processing of an outer query.
+C. Uses the result of an outer query to determine the processing of an outer query.
+D. Uses the result of an outer query to determine the processing of an inner query.
+
+Câu 6:
+A. Comparing one column value to another within the same table
+B. Lists of value
+C. Range checks
+D. System date
+
+Câu 7:
+A. Single-user database application
+B. Data mining database application
+C. E-commerce database application
+D. Multiuser database application
+
+Câu 8:
+A. Acts like a WHERE clause but is used for groups rather than rows.
+B. Acts like a WHERE clause but is used for rows rather than columns.
+C. Acts EXACTLY like a WHERE clause.
+D. Acts like a WHERE clause but is used for columns rather than groups.
+
+Câu 9:
+A. Relations
+B. Attributes
+C. Tables
+D. Rows
+
+Câu 10:
+A. The columns must be ordered.
+B. All of the entries in any column must be of the same kind.
+C. No two rows in a table may be identical.
+D. The cells of the table must contain a single value.
+
+Câu 11:
+A. UPDATE FROM CUSTOMER ...
+B. DROP FROM CUSTOMER ...
+C. REMOVE FROM CUSTOMER ...
+D. DELETE FROM CUSTOMER WHERE ...
+
+Câu 12:
+A. Managing technical issues in the database environment.
+B. Writing application programs.
+C. Physical database design.
+D. Overall management of data resources in an organization.
+
+Câu 13:
+A. Split the relation into two relations, each with a single theme.
+B. Add a composite key.
+C. Change the theme.
+D. Create a new theme.
+
+Câu 14:
+A. Never
+B. Always
+C. Commonly
+D. Seldom
+
+Câu 15:
+A. DELETE TABLE
+B. PURGE TABLE
+C. DROP TABLE
+D. REMOVE TABLE
+
+Câu 16:
+A. Minimal data redundancy.
+B. Program-data dependency.
+C. Improved data consistency.
+D. Improved data sharing.
+
+Câu 17:
+A. Divisible
+B. Different
+C. Indivisible
+D. Constant
+
+Câu 18:
+A. Sub
+B. Super
+C. Candidate
+D. Primary
+
+Câu 19:
+A. use USING to name the source table(s) and list the columns to be shown after WHERE.
+B. use USING to name the source table(s) and list the columns to be shown after SELECT.
+C. use FROM to name the source table(s) and list the columns to be shown after SELECT.
+D. use SELECT to name the source table(s) and list the columns to be shown after USING.
+
+Câu 20:
+A. reports
+B. metadata
+C. user data
+D. indexes
+
+Câu 21:
+A. Increased network traffic
+B. SQL can be optimized
+C. Greater security
+D. Code sharing
+
+Câu 22:
+A. CREATE
+B. NEW
+C. INSERT
+D. MAKE
+
+Câu 23:
+A. B → C.
+B. C is a determinant.
+C. A → C.
+D. (A,B) is a composite determinant.
+
+Câu 24:
+A. A subtype entity
+B. An erchetype entity
+C. An instance entity
+D. Itself
+
+Câu 25:
+A. Deletes the table structure along with the table data.
+B. Works whether or not referential integrity constraints would be violated.
+C. Is not an SQL statement.
+D. Deletes the table structure only.
+
+Câu 26:
+A. Can always be duplicated by a join.
+B. Has a distinct form that cannot be duplicated by a join.
+C. Cannot have its results sorted using ORDER BY.
+D. Can only be used with two tables.
+
+Câu 27:
+A. DDL
+B. HTML
+C. DML
+D. XML
+
+Câu 28:
+A. Can only be one column.
+B. Must always be composed of two or more columns.
+C. Identifies a column
+D. Identifies a row.
+
+Câu 29:
+A. An exact match is necessary in a CREATE statement.
+B. An exact match is not possible in a SELECT statement.
+C. An exact match is necessary in a SELECT statement.
+D. An exact match is not possible in a CREATE statement.
+
+Câu 30:
+A. Four
+B. Three
+C. One
+D. Two
+
+Câu 31:
+A. Record
+B. Field
+C. Column
+D. Relation
+
+Câu 32:
+A. Determinants
+B. Foreign keys
+C. Composite keys
+D. Candidate keys
+
+Câu 33:
+A. An operating system
+B. A DBMS
+C. A programming language
+D. A data sublanguage
+
+Câu 34:
+A. Understand what data exist
+B. Sample data
+C. What the data mean
+D. What the fine distinctions are between similar data items.
+
+Câu 35:
+A. Attributes
+B. Relationships
+C. Entities
+D. Identifiers
+
+Câu 36:
+A. Tables
+B. Records
+C. Fields
+D. Keys
+
+Câu 37:
+A. AUTO_INCREMENT
+B. UNIQUE
+C. SEQUENCE
+D. INDEX
+
+Câu 38:
+A. described
+B. self-describing
+C. an application program
+D. metadata compatible
+
+Câu 39:
+A. DDL
+B. XML
+C. DML
+D. HTML
+
+Câu 40:
+A. FOREIGN KEY
+B. PRIMARY KEY
+C. UNIQUE
+D. ALTERNATE KEY
+Phần đáp án:
+1 C
+2 A
+3 C
+4 C
+5 D
+6 D
+7 A
+8 A
+9 B
+10 A
+11 D
+12 D
+13 A
+14 D
+15 C
+16 B
+17 C
+18 D
+19 C
+20 A
+21 A
+22 C
+23 D
+24 D
+25 A
+26 C
+27 A
+28 D
+29 B
+30 A
+31 A
+32 D
+33 D
+34 B
+35 B
+36
+A
+37
+A
+38
+B
+39
+C
+40
+D
