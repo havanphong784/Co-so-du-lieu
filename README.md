@@ -1,166 +1,95 @@
-# 📚 CSDL Mastery - Ôn tập Cơ sở dữ liệu
+# 📚 CSDL Mastery - Ôn Tập Cơ Sở Dữ Liệu
 
-[![100% AI Generated](https://img.shields.io/badge/100%25-AI%20Generated-blueviolet?style=for-the-badge&logo=openai)](https://github.com/havanphong784/Q-A_Database)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/havanphong784/Q-A_Database)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-> ⚠️ **Lưu ý**: Nội dung được tạo bởi AI và có thể chưa chính xác. Vui lòng tự kiểm chứng trước khi sử dụng.
-
----
-
-## 🎯 Giới thiệu
-
-**CSDL Mastery** là ứng dụng web ôn tập kiến thức **Cơ sở dữ liệu** (Database) dành cho sinh viên. Ứng dụng cung cấp hai chế độ học tập:
-
-| Chế độ | Mô tả |
-|--------|-------|
-| 📖 **Q&A Review** | Xem câu hỏi và đáp án, học theo cách thức flashcard |
-| ✏️ **Trắc Nghiệm** | Chọn đáp án A/B/C/D, kiểm tra kiến thức ngay lập tức |
+> **Giới thiệu**: Ứng dụng web ôn tập kiến thức Database hiện đại, giao diện đẹp, hỗ trợ học tập hiệu quả.
 
 ---
 
-## 🚀 Demo
+## 🎯 Chế Độ Học Tập
 
-🔗 **[Xem Demo](https://havanphong784.github.io/Q-A_Database/)**
-
----
-
-## ✨ Tính năng
-
-### 📱 Giao diện
-- 🎨 **Dark Mode** với gradient glassmorphism
-- 📐 **Responsive Design** - Hoạt động tốt trên mobile
-- ✨ **Animations** mượt mà và hiện đại
-- 🔤 **Font Outfit** từ Google Fonts
-
-### 🎮 Chức năng
-- ⌨️ **Phím tắt** (1-4 chọn đáp án, ← → chuyển câu, Enter kiểm tra)
-- 📊 **Score Tracking** - Theo dõi điểm số đúng/sai
-- 🏷️ **Lọc theo Chapter** - Chọn chủ đề muốn ôn tập
-- 📚 **Vocabulary Panel** - Hiển thị từ vựng liên quan
-- 📈 **Progress Bar** - Thanh tiến độ làm bài
-
-### 📝 Nội dung
-- **170+** câu hỏi trắc nghiệm (MCQ)
-- **250+** câu hỏi Q&A Review
-- **300+** từ vựng tiếng Anh chuyên ngành
-- Bao gồm các chủ đề:
-  - Chapter 1: Introduction to Database
-  - Chapter 2: ER Model & Database Design
-  - Chapter 2: Relational Algebra
-  - Chapter 3: Normalization & Functional Dependencies
-  - Chapter 3: Normal Forms (1NF, 2NF, 3NF, BCNF)
-  - Chapter 4: SQL DDL/DML
-  - Chapter 4: SQL SELECT & VIEW
-  - Chapter 4: SQL Subqueries & Joins
+| Chế độ | Icon | Mô tả |
+| :--- | :---: | :--- |
+| **Q&A Review** | 📖 | Xem câu hỏi và đáp án dạng Flashcard. Thích hợp để học thuộc lòng. |
+| **Trắc Nghiệm** | ✏️ | Chọn đáp án A/B/C/D. Có tính điểm và lưu lịch sử làm bài. |
 
 ---
 
-## 🛠️ Cài đặt
+## ✨ Tính Năng Nổi Bật
 
-### Yêu cầu
-- Trình duyệt web hiện đại (Chrome, Firefox, Edge, Safari)
-- Không cần cài đặt thêm gì!
+### 📱 Giao Diện & Trải Nghiệm
+- 🎨 **Modern UI**: Dark Mode, Glassmorphism, Gradient.
+- 📐 **Responsive**: Tương thích hoàn hảo mọi thiết bị (Desktop, Tablet, Mobile).
+- ⚡ **Animations**: Hiệu ứng chuyển cảnh mượt mà.
 
-### Chạy local
+### 🎮 Chức Năng Chính
+- **Phím Tắt Thông Minh**: Dùng phím số (1-4) hoặc phím mũi tên để thao tác nhanh.
+- **Theo Dõi Tiến Độ**: Lưu lại số câu đúng/sai, hiển thị thanh tiến độ trực quan.
+- **Lọc Theo Chương**: Dễ dàng chọn chủ đề ôn tập cụ thể.
+- **Từ Vựng Chuyên Ngành**: Panel riêng hiển thị từ vựng tiếng Anh đi kèm.
+
+### 📝 Kho Dữ Liệu Phong Phú
+- 📦 **420+** Câu hỏi tổng hợp.
+- 🔤 **300+** Từ vựng chuyên ngành.
+- 📚 **8** Chương kiến thức bao phủ toàn bộ giáo trình.
+
+---
+
+## 🚀 Hướng Dẫn Sử Dụng
+
+### 1. Cài Đặt & Chạy
+Không cần cài đặt phức tạp! Chỉ cần tải về và chạy ngay.
+
 ```bash
 # Clone repository
 git clone https://github.com/havanphong784/Q-A_Database.git
 
-# Mở file index.html trong trình duyệt
-# Hoặc sử dụng Live Server trong VS Code
+# Mở file index.html (Q&A) hoặc mcq.html (Trắc Nghiệm)
 ```
+
+### 2. Phím Tắt
+
+#### 📖 Trang Q&A Review
+| Phím | Hành Động |
+| :---: | :--- |
+| `Space` / `Enter` | Hiện / Ẩn đáp án |
+| `←` / `→` | Chuyển câu hỏi |
+
+#### ✏️ Trang Trắc Nghiệm
+| Phím | Hành Động |
+| :---: | :--- |
+| `1` / `A` | Chọn đáp án **A** |
+| `2` / `B` | Chọn đáp án **B** |
+| `3` / `C` | Chọn đáp án **C** |
+| `4` / `D` | Chọn đáp án **D** |
+| `Enter` | Kiểm tra / Câu tiếp theo |
 
 ---
 
-## 📁 Cấu trúc dự án
+## 📁 Cấu Trúc Dự Án
 
 ```
 Q-A_Database/
-├── 📄 index.html          # Trang Q&A Review
-├── 📄 mcq.html             # Trang Trắc Nghiệm
-├── 📜 quiz_data.js         # Dữ liệu câu hỏi Q&A (250+ câu)
-├── 📜 mcq_data.js          # Dữ liệu trắc nghiệm (170+ câu)
-├── 📜 vocab_data.js        # Từ vựng tiếng Anh (300+ từ)
-└── 📄 README.md            # Tài liệu dự án
+├── 📄 index.html       # Giao diện Q&A Review (Flashcard)
+├── 📄 mcq.html         # Giao diện Trắc Nghiệm (Quiz)
+├── 📂 data/
+│   ├── 📜 quiz_data.js     # Dữ liệu câu hỏi Q&A
+│   ├── 📜 mcq_data.js      # Dữ liệu câu hỏi Trắc Nghiệm
+│   └── 📜 vocab_data.js    # Dữ liệu Từ vựng
+└── 📄 README.md        # Tài liệu hướng dẫn
 ```
 
 ---
 
-## ⌨️ Phím tắt
+## 🤖 Tech Stack
 
-### Trang Q&A Review
-| Phím | Chức năng |
-|------|-----------|
-| `Space` / `Enter` | Hiện/Ẩn đáp án |
-| `←` | Câu trước |
-| `→` | Câu tiếp |
-
-### Trang Trắc Nghiệm
-| Phím | Chức năng |
-|------|-----------|
-| `1` / `A` | Chọn đáp án A |
-| `2` / `B` | Chọn đáp án B |
-| `3` / `C` | Chọn đáp án C |
-| `4` / `D` | Chọn đáp án D |
-| `Enter` | Kiểm tra đáp án |
-| `←` | Câu trước |
-| `→` | Câu tiếp |
-
----
-
-## 🖼️ Screenshots
-
-### Desktop View
-![Desktop Layout](https://via.placeholder.com/800x450/0f172a/38bdf8?text=CSDL+Mastery)
-
-### Mobile View
-![Mobile Layout](https://via.placeholder.com/400x700/0f172a/38bdf8?text=Mobile+View)
-
----
-
-## 🤖 Công nghệ sử dụng
-
-- **HTML5** - Cấu trúc trang web
-- **CSS3** - Styling với gradient, glassmorphism, animations
-- **Vanilla JavaScript** - Logic và tương tác
-- **Google Fonts (Outfit)** - Typography
-
----
-
-## 📈 Thống kê
-
-| Metric | Giá trị |
-|--------|---------|
-| Tổng câu hỏi | **420+** |
-| Từ vựng | **300+** |
-| Chapters | **8** |
-| Kích thước | **~200 KB** |
-
----
-
-## 👤 Tác giả
-
-**Ha Van Phong**
-
-- GitHub: [@havanphong784](https://github.com/havanphong784)
-
----
-
-## 📄 License
-
-Dự án này được phát hành dưới giấy phép **MIT License**.
-
----
-
-## 🙏 Acknowledgements
-
-- Nội dung được tạo với sự hỗ trợ của **AI**
-- Icons từ **Emoji**
-- Font từ **Google Fonts**
+- **HTML5 / CSS3**: Layout hiện đại, không dùng Framework nặng.
+- **Google Fonts**: Sử dụng font *Outfit* cho trải nghiệm đọc tốt nhất.
+- **Vanilla JS**: Xử lý logic nhanh, nhẹ, không phụ thuộc thư viện ngoài.
 
 ---
 
 <p align="center">
-  <b>🤖 100% AI Generated</b><br>
-  <sub>Nội dung được tạo bởi AI và có thể chưa chính xác. Vui lòng tự kiểm chứng.</sub>
+  <sub>Made with ❤️ by <b>Ha Van Phong</b> & <b>AI Assistant</b></sub>
 </p>
